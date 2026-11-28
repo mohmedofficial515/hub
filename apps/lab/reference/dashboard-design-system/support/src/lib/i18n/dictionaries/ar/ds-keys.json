@@ -1,0 +1,2375 @@
+{
+  "common": {
+    "dsButtonsDemos": {
+      "composite": {
+        "addProperty": "إضافة عقار",
+        "exportCsv": "تصدير CSV",
+        "advancedFilter": "تصفية متقدمة",
+        "copyLink": "نسخ الرابط",
+        "more": "المزيد",
+        "additionalActions": "إجراءات إضافية",
+        "preview": "معاينة",
+        "edit": "تعديل",
+        "delete": "حذف",
+        "permanentDelete": "حذف نهائي"
+      },
+      "variants": {
+        "default": "أساسي",
+        "secondary": "ثانوي",
+        "outline": "محدّد",
+        "ghost": "شبح",
+        "link": "رابط",
+        "destructive": "خطأ"
+      },
+      "sizes": {
+        "xs": "صغير جدًا",
+        "sm": "صغير",
+        "default": "افتراضي",
+        "lg": "كبير"
+      },
+      "icons": {
+        "addClient": "إضافة عميل",
+        "exportReport": "تصدير التقرير",
+        "sendOffer": "إرسال العرض",
+        "saving": "جارٍ الحفظ…",
+        "disabled": "معطّل"
+      },
+      "block": {
+        "publishAd": "نشر الإعلان الآن",
+        "saveDraft": "حفظ كمسودة"
+      },
+      "iconButtons": {
+        "copy": "نسخ",
+        "edit": "تعديل",
+        "preview": "معاينة",
+        "download": "تنزيل",
+        "add": "إضافة",
+        "filter": "تصفية",
+        "more": "المزيد",
+        "delete": "حذف"
+      },
+      "creative": {
+        "brandGradient": "تدرّج العلامة",
+        "purpleGradient": "تدرّج بنفسجي",
+        "orangeGradient": "تدرّج برتقالي",
+        "greenGlow": "توهّج أخضر",
+        "softTransparent": "ناعم شفاف",
+        "fillOnHover": "تعبئة عند التحويم",
+        "openReport": "فتح التقرير",
+        "launchCampaign": "إطلاق الحملة",
+        "elevatedPill": "حبّة مرتفعة",
+        "movingShine": "لمعان متحرك"
+      },
+      "rowActions": {
+        "label": "إجراءات الصف",
+        "villaName": "فيلا — حي الياسمين",
+        "viewDetails": "عرض التفاصيل",
+        "edit": "تعديل",
+        "copyLink": "نسخ الرابط",
+        "delete": "حذف"
+      },
+      "splitButton": {
+        "saveContract": "حفظ العقد",
+        "saveOptions": "خيارات الحفظ",
+        "saveAndClose": "حفظ وإغلاق",
+        "saveAsDraft": "حفظ كمسودة",
+        "saveAndSend": "حفظ وإرسال للتوقيع"
+      }
+    },
+    "dsButtons": {
+      "description": "زر واحد بأنماط وأحجام وأشكال إبداعية متعددة، مع قوائم الإجراءات المنسدلة.",
+      "compositeDescription": "شريط إجراءات صفحة حقيقي: أساسي + محدّد + أيقونات + قائمة منسدلة",
+      "components": {
+        "button": {
+          "title": "الزر",
+          "description": "مكوّن واحد — ستة أنماط وأربعة أحجام وحالات تحميل وتعطيل، كلها عبر البروبس.",
+          "variants": {
+            "sixStyles": {
+              "title": "الأنماط الستة",
+              "description": "variant: default · secondary · outline · ghost · link · destructive"
+            },
+            "sizes": {
+              "title": "الأحجام",
+              "description": "size: xs · sm · default · lg"
+            },
+            "iconsStates": {
+              "title": "مع الأيقونات والحالات",
+              "description": "أيقونة بادئة أو لاحقة + حالة تحميل + معطّل"
+            },
+            "fullWidth": {
+              "title": "بعرض كامل",
+              "description": "className=\"w-full\" — أزرار النماذج والشيتات"
+            }
+          }
+        },
+        "iconButton": {
+          "title": "زر الأيقونة",
+          "description": "نفس الزر بأحجام مربعة للأيقونات — عماد أشرطة الأدوات وإجراءات الجداول.",
+          "variants": {
+            "fourSizes": {
+              "title": "الأحجام الأربعة",
+              "description": "icon-xs · icon-sm · icon · icon-lg"
+            },
+            "styles": {
+              "title": "الأنماط",
+              "description": "نفس variants الزر النصي"
+            },
+            "tooltip": {
+              "title": "مع تلميح Tooltip",
+              "description": "زر أيقونة بلا نص يحتاج تلميحًا دائمًا"
+            }
+          }
+        },
+        "creative": {
+          "title": "الأشكال الإبداعية",
+          "description": "نفس المكوّن Button — التدرّجات والتوهّج والحركة كلها عبر className فقط، بلا مكوّن جديد.",
+          "variants": {
+            "gradients": {
+              "title": "تدرّجات لونية",
+              "description": "bg-gradient-to-l + ظل ملوّن يتوهّج عند التحويم"
+            },
+            "glow": {
+              "title": "توهّج وشفافية",
+              "description": "ظلال ملوّنة وأنماط ناعمة وتعبئة عند التحويم"
+            },
+            "motion": {
+              "title": "تأثيرات حركية",
+              "description": "أيقونات تتحرك، ارتفاع عند التحويم، لمعان يعبر الزر"
+            }
+          }
+        },
+        "dropdownMenu": {
+          "title": "قائمة الإجراءات",
+          "description": "قائمة منسدلة للإجراءات — نمط إجراءات الصفوف في كل جداول المشروع.",
+          "variants": {
+            "rowActions": {
+              "title": "قائمة إجراءات صف",
+              "description": "عنوان + إجراءات + فاصل + إجراء خطأ"
+            },
+            "splitButton": {
+              "title": "زر منقسم",
+              "description": "إجراء أساسي + سهم يفتح خيارات إضافية"
+            }
+          }
+        }
+      }
+    },
+    "dsTextFieldsDemos": {
+      "composite": {
+        "defaultName": "خالد المطيري",
+        "nameLabel": "اسم العميل",
+        "phoneLabel": "رقم الجوال",
+        "emailLabel": "البريد الإلكتروني",
+        "emailPlaceholder": "name@dashboard.com",
+        "passwordLabel": "كلمة المرور",
+        "notesLabel": "ملاحظات إضافية",
+        "notesPlaceholder": "تفاصيل الطلب أو تفضيلات العميل…"
+      },
+      "textField": {
+        "basicTitle": "فيلا دوبلكس — حي الياسمين",
+        "adTitleLabel": "عنوان الإعلان",
+        "adTitlePlaceholder": "مثال: فيلا في حي الياسمين",
+        "districtLabel": "الحي",
+        "districtPlaceholder": "اسم الحي",
+        "districtDescription": "يظهر في بطاقة العقار ونتائج البحث.",
+        "searchLabel": "بحث",
+        "searchPlaceholder": "ابحث عن عقار…",
+        "readonlyDefault": "REF-2026-0114",
+        "disabledDefault": "قيمة معطّلة",
+        "refLabel": "الرقم المرجعي",
+        "refDescription": "للقراءة فقط — يُولَّد تلقائيًا.",
+        "disabledLabel": "حقل معطّل"
+      },
+      "textarea": {
+        "descLabel": "وصف العقار",
+        "descPlaceholder": "اكتب وصفًا تفصيليًا…",
+        "summaryDefault": "فيلا حديثة بتشطيب فاخر وموقع مميز قرب الخدمات.",
+        "summaryLabel": "الملخص التسويقي"
+      },
+      "password": {
+        "newPasswordLabel": "كلمة مرور جديدة"
+      },
+      "phone": {
+        "ownerPhoneDefault": "0551234567",
+        "ownerPhoneLabel": "جوال المالك",
+        "agentPhoneLabel": "جوال الوسيط",
+        "agentPhoneDescription": "اختياري — للتواصل المباشر."
+      }
+    },
+    "dsTextFields": {
+      "description": "حقول الإدخال النصية المشتركة: نص وبريد وبحث ومساحة نص وكلمة مرور وجوال سعودي.",
+      "compositeDescription": "نموذج تواصل عميل: الحقول الأربعة تعمل معًا داخل AppForm واحد",
+      "components": {
+        "textField": {
+          "title": "حقل النص",
+          "description": "الحقل النصي الأساسي — تسمية ورسالة خطأ وربط aria تلقائيًا، مع بادئات وأنواع HTML.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "required + description — التسمية والوصف المساعد من البروبس"
+            },
+            "prefix": {
+              "title": "مع بادئة أيقونية",
+              "description": "prefix + type=email/search — البريد يُقلب LTR تلقائيًا"
+            },
+            "states": {
+              "title": "حالات القراءة والتعطيل",
+              "description": "readOnly · disabled"
+            }
+          }
+        },
+        "textareaField": {
+          "title": "مساحة النص",
+          "description": "نص متعدد الأسطر مع عدّاد أحرف اختياري وحد أقصى.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "rows للتحكم في الارتفاع"
+            },
+            "counter": {
+              "title": "مع عدّاد الأحرف",
+              "description": "maxLength + showCounter"
+            }
+          }
+        },
+        "passwordField": {
+          "title": "كلمة المرور",
+          "description": "إظهار/إخفاء مدمج، ومؤشر قوة اختياري بقواعد حية.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "زر الإظهار/الإخفاء مدمج"
+            },
+            "strength": {
+              "title": "مع مؤشر القوة",
+              "description": "showStrength — اكتب لترى المؤشر والقواعد"
+            }
+          }
+        },
+        "phoneField": {
+          "title": "الجوال السعودي",
+          "description": "يقبل الأرقام فقط ويحدّها بعشر خانات تبدأ بـ 05 — قناع سعودي جاهز.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "جرّب كتابة حروف — تُرفض تلقائيًا"
+            },
+            "filled": {
+              "title": "إلزامي واختياري",
+              "description": "required + description"
+            }
+          }
+        }
+      }
+    },
+    "dsNumericFieldsDemos": {
+      "composite": {
+        "priceLabel": "سعر العقار",
+        "areaLabel": "المساحة",
+        "commissionLabel": "نسبة العمولة",
+        "roomsLabel": "عدد الغرف",
+        "budgetRangeLabel": "نطاق الميزانية",
+        "maxBudgetLabel": "أقصى ميزانية للفلترة"
+      },
+      "currency": {
+        "priceLabel": "سعر العقار",
+        "annualRentLabel": "الإيجار السنوي",
+        "depositLabel": "مبلغ التأمين",
+        "depositDescription": "اختياري — يُسترد نهاية العقد."
+      },
+      "number": {
+        "floorsLabel": "عدد الأدوار",
+        "unitsLabel": "عدد الوحدات"
+      },
+      "unit": {
+        "areaLabel": "المساحة",
+        "durationLabel": "مدة العقد",
+        "ageLabel": "عمر العقار"
+      },
+      "counter": {
+        "roomsLabel": "عدد الغرف",
+        "bathsLabel": "دورات المياه"
+      },
+      "slider": {
+        "commissionLabel": "نسبة العمولة",
+        "maxPriceLabel": "أقصى سعر"
+      },
+      "range": {
+        "budgetRangeLabel": "نطاق الميزانية",
+        "areaRangeLabel": "نطاق المساحة (م²)"
+      },
+      "percent": {
+        "commissionLabel": "نسبة العمولة",
+        "discountLabel": "نسبة الخصم",
+        "discountDescription": "تُطبَّق على إجمالي الفاتورة."
+      }
+    },
+    "dsNumericFields": {
+      "description": "العملة والوحدات والنسب والعدّادات والمنزلقات — فواصل آلاف وأرقام لاتينية وأيقونة ريال تلقائية.",
+      "compositeDescription": "لوحة تسعير عقار كاملة: عملة + مساحة + عمولة + عدّاد + نطاق + منزلق",
+      "components": {
+        "currencyField": {
+          "title": "حقل العملة",
+          "description": "فواصل الآلاف تُضاف فورًا وأيقونة الريال ملحقة تلقائيًا — إنفاذ قاعدة SarIcon آليًا.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "اكتب رقمًا — الفواصل والريال تلقائيًا"
+            },
+            "pair": {
+              "title": "ثنائي في صف",
+              "description": "إيجار + تأمين داخل FormRow"
+            }
+          }
+        },
+        "numberField": {
+          "title": "حقل الأرقام",
+          "description": "type=text + inputMode=numeric عمدًا — يمنع تغيّر القيمة بعجلة الفأرة.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "أدوار ووحدات — أعداد صحيحة"
+            }
+          }
+        },
+        "unitField": {
+          "title": "حقل الوحدات",
+          "description": "رقم بلاحقة وحدة جاهزة: م² · يوم · شهر · سنة · % — مع فواصل آلاف اختيارية.",
+          "variants": {
+            "variants": {
+              "title": "م² وشهور وسنوات",
+              "description": "UNIT_SQM · UNIT_MONTHS · UNIT_YEARS"
+            }
+          }
+        },
+        "counterField": {
+          "title": "العدّاد",
+          "description": "زيادة ونقصان بحدود دنيا وقصوى — الغرف ودورات المياه والمواقف.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "min/max يعطّلان الزرّين عند الحدود"
+            }
+          }
+        },
+        "sliderField": {
+          "title": "المنزلق",
+          "description": "قيمة واحدة على مدى — مبني على ui/slider مع لاحقة قيمة وحدود ظاهرة.",
+          "variants": {
+            "percent": {
+              "title": "نسبة مئوية",
+              "description": "valueSuffix=\"%\" + showBounds"
+            },
+            "price": {
+              "title": "مدى سعري واسع",
+              "description": "step=50,000 حتى عشرة ملايين"
+            }
+          }
+        },
+        "rangeField": {
+          "title": "حقل النطاق",
+          "description": "من/إلى في حقلين مترابطين — نمط الميزانيات والمساحات في الفلاتر.",
+          "variants": {
+            "currency": {
+              "title": "نطاق عملة",
+              "description": "variant=\"currency\" — ريال تلقائيًا"
+            },
+            "number": {
+              "title": "نطاق رقمي",
+              "description": "الافتراضي — مساحات وأعداد"
+            }
+          }
+        },
+        "percentField": {
+          "title": "حقل النسبة",
+          "description": "رقم بلاحقة % — العمولات والخصومات، والحدود تُفرض عبر zod.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "عمولة وخصم في صف واحد"
+            }
+          }
+        }
+      }
+    },
+    "dsIdentityFieldsDemos": {
+      "composite": {
+        "ownerIdLabel": "هوية المالك",
+        "crLabel": "السجل التجاري",
+        "vatLabel": "الرقم الضريبي",
+        "deedLabel": "رقم الصك العقاري",
+        "ibanLabel": "آيبان تحويل العمولات"
+      },
+      "nationalId": {
+        "label": "رقم الهوية / الإقامة",
+        "description": "10 أرقام تبدأ بـ 1 (مواطن) أو 2 (مقيم)."
+      },
+      "crNumber": {
+        "label": "السجل التجاري",
+        "description": "10 أرقام — جرّب كتابة حروف."
+      },
+      "vatNumber": {
+        "label": "الرقم الضريبي",
+        "description": "15 رقمًا يبدأ وينتهي بـ 3 — متوافق مع زاتكا."
+      },
+      "iban": {
+        "label": "آيبان التحويل",
+        "description": "الصق آيبان بمسافات وأحرف صغيرة — يُطبَّع ويُعرض بمجموعات رباعية ويُخزَّن مضغوطًا."
+      },
+      "deedNumber": {
+        "label": "رقم الصك العقاري"
+      }
+    },
+    "dsIdentityFields": {
+      "description": "أقنعة الإدخال السعودية الرسمية — هوية وسجل تجاري ورقم ضريبي وآيبان وصك، بأنماط تحقق جاهزة.",
+      "compositeDescription": "نموذج توثيق منشأة: الحقول الخمسة بأقنعتها داخل نموذج واحد",
+      "components": {
+        "nationalIdField": {
+          "title": "رقم الهوية",
+          "description": "قناع الهوية/الإقامة — SAUDI_ID_PATTERN مُصدَّر للاستخدام في مخططات zod.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "يقبل الأرقام فقط بحد 10 خانات"
+            }
+          }
+        },
+        "crNumberField": {
+          "title": "السجل التجاري",
+          "description": "قناع سجل المنشأة — CR_NUMBER_PATTERN جاهز للتحقق.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "10 أرقام"
+            }
+          }
+        },
+        "vatNumberField": {
+          "title": "الرقم الضريبي",
+          "description": "قناع الرقم الضريبي المتوافق مع زاتكا — VAT_NUMBER_PATTERN.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "15 رقمًا يبدأ وينتهي بـ 3"
+            }
+          }
+        },
+        "ibanField": {
+          "title": "الآيبان السعودي",
+          "description": "لصق ذكي وتطبيع تلقائي وعرض بمجموعات رباعية — SAUDI_IBAN_PATTERN.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "SA + 22 رقمًا"
+            }
+          }
+        },
+        "deedNumberField": {
+          "title": "رقم الصك",
+          "description": "قناع صك الملكية العقارية المستخدم في نماذج الإعلان والتوثيق.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "أرقام فقط"
+            }
+          }
+        }
+      }
+    },
+    "dsChoiceFieldsDemos": {
+      "composite": {
+        "requestTypeLabel": "نوع الطلب",
+        "propertyTypeLabel": "نوع العقار",
+        "cityLabel": "المدينة",
+        "featuresLabel": "المميزات",
+        "servicesLabel": "الخدمات المطلوبة",
+        "publishedLabel": "تفعيل التنبيهات",
+        "publishedDescription": "إشعار فوري عند توفر عقار مطابق."
+      },
+      "select": {
+        "statusLabel": "حالة الإعلان",
+        "cycleLabel": "دورة السداد",
+        "cyclePlaceholder": "اختر الدورة…"
+      },
+      "combobox": {
+        "cityLabel": "المدينة",
+        "featuresLabel": "مميزات العقار",
+        "featuresPlaceholder": "اختر المميزات…"
+      },
+      "radioCard": {
+        "propertyTypeLabel": "نوع العقار",
+        "paymentLabel": "طريقة السداد",
+        "ageLabel": "عمر العقار",
+        "furnishedLabel": "هل العقار مفروش؟"
+      },
+      "radio": {
+        "requestTypeLabel": "نوع الطلب",
+        "fundingLabel": "طريقة التمويل",
+        "ageLabel": "عمر العقار",
+        "propertyKindLabel": "نوع العقار"
+      },
+      "checkbox": {
+        "termsLabel": "أوافق على شروط النشر",
+        "termsDescription": "تشمل سياسة العمولة وحقوق الوسيط.",
+        "marketingLabel": "استلام العروض التسويقية",
+        "amenitiesLabel": "مرافق إضافية",
+        "servicesLabel": "الخدمات المتوفرة",
+        "featuresLabel": "مميزات العقار"
+      },
+      "switch": {
+        "publishedLabel": "نشر الإعلان",
+        "publishedDescription": "سيظهر العقار في نتائج البحث العامة فور الحفظ.",
+        "featuredLabel": "إعلان مميز",
+        "featuredDescription": "يتصدّر نتائج البحث ويظهر في الصفحة الرئيسية."
+      },
+      "tags": {
+        "tagsLabel": "وسوم البحث",
+        "tagsDescription": "اكتب ثم Enter أو فاصلة — Backspace على حقل فارغ يحذف آخر وسم."
+      },
+      "yesNo": {
+        "hasMortgageLabel": "هل على العقار رهن؟",
+        "negotiableLabel": "السعر قابل للتفاوض؟",
+        "yesLabel": "نعم",
+        "noLabel": "لا"
+      },
+      "hierarchical": {
+        "propertyKindLabel": "تصنيف العقار",
+        "assigneeLabel": "إسناد إلى موظف",
+        "assigneeSearchableDescription": "اكتب للبحث عبر كل الأقسام — يطوي الهرم ويعرض نتائج مسطّحة.",
+        "propertyKindLoadingDescription": "حالة التحميل أثناء جلب البيانات من الـ API."
+      },
+      "options": {
+        "cities": {
+          "riyadh": "الرياض",
+          "jeddah": "جدة",
+          "dammam": "الدمام",
+          "makkah": "مكة المكرمة",
+          "madinah": "المدينة المنورة",
+          "abha": "أبها"
+        },
+        "statuses": {
+          "active": "نشط",
+          "draft": "مسودة",
+          "archived": "مؤرشف"
+        },
+        "features": {
+          "pool": "مسبح",
+          "elevator": "مصعد",
+          "garage": "مواقف خاصة",
+          "garden": "حديقة",
+          "smart": "نظام ذكي",
+          "furnished": "مفروش",
+          "maid": "غرفة خادمة",
+          "driver": "غرفة سائق",
+          "solar": "طاقة شمسية",
+          "gym": "نادٍ رياضي"
+        },
+        "propertyTypes": {
+          "villa": "فيلا",
+          "apartment": "شقة",
+          "land": "أرض",
+          "shop": "محل",
+          "warehouse": "مستودع",
+          "office": "مكتب"
+        },
+        "requestTypes": {
+          "buy": "شراء",
+          "buyDescription": "طلب تملّك عقار",
+          "rent": "إيجار",
+          "rentDescription": "طلب استئجار",
+          "invest": "استثمار"
+        },
+        "ages": {
+          "new": "جديد",
+          "1-5": "1–5 سنوات",
+          "5-10": "5–10 سنوات",
+          "10+": "أكثر من 10"
+        },
+        "payments": {
+          "cash": "كاش",
+          "cashDescription": "دفعة واحدة عند التعاقد",
+          "installments": "أقساط",
+          "installmentsDescription": "دفعات شهرية متفق عليها",
+          "financing": "تمويل بنكي",
+          "financingDescription": "عبر أحد البنوك المعتمدة"
+        },
+        "services": {
+          "water": "مياه",
+          "electricity": "كهرباء",
+          "internet": "ألياف بصرية",
+          "gas": "غاز مركزي"
+        },
+        "cycles": {
+          "monthly": "شهري",
+          "quarterly": "ربع سنوي",
+          "yearly": "سنوي"
+        },
+        "funding": {
+          "bank": "تمويل بنكي",
+          "bankDescription": "عبر أحد البنوك المعتمدة",
+          "installment": "أقساط للمطوّر",
+          "installmentDescription": "خطة أقساط مباشرة مع المطوّر"
+        },
+        "amenities": {
+          "parking": "مواقف",
+          "parkingDescription": "مظللة",
+          "security": "حراسة",
+          "securityDescription": "على مدار الساعة",
+          "gym": "نادٍ رياضي",
+          "gymDescription": "مجهّز بالكامل",
+          "playground": "ملعب أطفال",
+          "playgroundDescription": "منطقة آمنة"
+        },
+        "hierarchyGroups": {
+          "residential": "سكني",
+          "commercial": "تجاري",
+          "industrial": "صناعي"
+        },
+        "hierarchyItems": {
+          "duplex": "دوبلكس",
+          "floor": "دور",
+          "showroom": "معرض",
+          "factory": "مصنع"
+        },
+        "departmentGroups": {
+          "sales": "المبيعات",
+          "finance": "المالية",
+          "marketing": "التسويق",
+          "operations": "العمليات",
+          "support": "الدعم الفني"
+        },
+        "employees": {
+          "u1": "أحمد الشمري",
+          "u2": "سارة القحطاني",
+          "u3": "خالد العتيبي",
+          "u4": "نورة الدوسري",
+          "u5": "فهد الحربي",
+          "u6": "ريم المطيري",
+          "u7": "عبدالله الغامدي",
+          "u8": "منى الزهراني",
+          "u9": "ماجد السبيعي",
+          "u10": "لمى الرشيد",
+          "u11": "طارق البلوي",
+          "u12": "هند العنزي",
+          "u13": "بدر الشهري",
+          "u14": "يوسف الجهني",
+          "u15": "دانة الفيصل",
+          "u16": "سلطان المالكي",
+          "u17": "عمر الأحمدي",
+          "u18": "جواهر النمر",
+          "u19": "راكان الخالدي"
+        }
+      },
+      "tagsTags": {
+        "northFacade": "واجهة شمالية",
+        "nearSchools": "قريب من المدارس"
+      }
+    },
+    "dsChoiceFields": {
+      "description": "كل أنماط الاختيار: قوائم منسدلة وبحث وبطاقات راديو بخمسة أشكال ومجموعات خيارات ووسوم ومفاتيح.",
+      "compositeDescription": "نموذج تفضيلات طلب عقار: تبويبات + بلاطات + بحث + رقائق + مفتاح",
+      "components": {
+        "selectField": {
+          "title": "القائمة المنسدلة",
+          "description": "الاختيار الأساسي من قائمة قصيرة — يستبدل 62 استخدامًا خامًا لـ Select.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "قيمة افتراضية + placeholder"
+            }
+          }
+        },
+        "comboboxField": {
+          "title": "القائمة الباحثة",
+          "description": "قائمة ببحث مدمج — للقوائم الطويلة، مع وضع تعدد الاختيارات برقائق.",
+          "variants": {
+            "single": {
+              "title": "اختيار مفرد",
+              "description": "افتح واكتب للبحث"
+            },
+            "multiple": {
+              "title": "تعدد برقائق",
+              "description": "multiple — الاختيارات رقائق قابلة للإزالة"
+            }
+          }
+        },
+        "radioCardField": {
+          "title": "بطاقات الراديو",
+          "description": "مكوّن واحد بخمسة أشكال: tile · card · tabs · yes-no · icon — كلها عبر variant.",
+          "variants": {
+            "tile": {
+              "title": "بلاطات بأيقونات",
+              "description": "variant=\"tile\" + columns={4}"
+            },
+            "card": {
+              "title": "بطاقات بوصف",
+              "description": "variant=\"card\" — للخيارات التي تحتاج شرحًا"
+            },
+            "tabs": {
+              "title": "تبويبات",
+              "description": "variant=\"tabs\" — الخيارات القصيرة"
+            },
+            "yesNo": {
+              "title": "نعم / لا",
+              "description": "variant=\"yes-no\" — سؤال ثنائي جاهز"
+            }
+          }
+        },
+        "radioField": {
+          "title": "الراديو الكلاسيكي",
+          "description": "مكوّن راديو ديناميكي بأربعة أشكال عبر prop واحد: default · card · pill · icon-card — كلها تدعم لوحة المفاتيح وقارئات الشاشة.",
+          "variants": {
+            "default": {
+              "title": "كلاسيكي — default",
+              "description": "زرّ راديو مرئي + تسمية جانبية مع أيقونة ووصف"
+            },
+            "card": {
+              "title": "بطاقة — card",
+              "description": "variant=\"card\" — بطاقات كاملة مع مؤشر راديو مدمج وأيقونة ووصف"
+            },
+            "pill": {
+              "title": "رقيقة — pill",
+              "description": "variant=\"pill\" — رقائق أفقية مضغوطة للخيارات القصيرة"
+            },
+            "iconCard": {
+              "title": "بطاقة أيقونة — icon-card",
+              "description": "variant=\"icon-card\" — شبكة بأيقونة بارزة، مثالية لتصنيف العقار"
+            }
+          }
+        },
+        "checkboxField": {
+          "title": "خانات الاختيار",
+          "description": "خانة مفردة بموافقة، ومجموعات بأعمدة أو رقائق مع بحث اختياري.",
+          "variants": {
+            "basic": {
+              "title": "خانة مفردة",
+              "description": "موافقات وتفضيلات"
+            },
+            "columns": {
+              "title": "مجموعة بأعمدة",
+              "description": "columns={2} + وصف لكل خيار"
+            },
+            "pills": {
+              "title": "رقائق Pills",
+              "description": "variant=\"pills\""
+            },
+            "searchable": {
+              "title": "رقائق مع بحث",
+              "description": "searchable — للقوائم الطويلة"
+            }
+          }
+        },
+        "switchField": {
+          "title": "المفتاح",
+          "description": "تشغيل/إيقاف بصف موحّد: تسمية ووصف ومفتاح — نمط صفوف الإعدادات.",
+          "variants": {
+            "basic": {
+              "title": "صفوف إعدادات",
+              "description": "label + description"
+            }
+          }
+        },
+        "yesNoField": {
+          "title": "نعم / لا",
+          "description": "سؤال بجواب منطقي boolean — زرّان جاهزان بتسميات قابلة للتخصيص.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "القيمة boolean — yesLabel/noLabel اختياريان"
+            }
+          }
+        },
+        "hierarchicalSelectField": {
+          "title": "الاختيار الهرمي",
+          "description": "اختيار هرمي عام (مجموعة → عنصر) لأي كيان بزنس، بثلاثة أشكال عرض + بحث ودعم بيانات الـ API.",
+          "variants": {
+            "tabs": {
+              "title": "تبويبات — tabs",
+              "description": "variant=\"tabs\" (الافتراضي) — تبويبات أفقية + شبكة"
+            },
+            "columns": {
+              "title": "أعمدة — columns",
+              "description": "variant=\"columns\" — قائمة مجموعات جانبية + لوحة (لكثرة المجموعات)"
+            },
+            "accordion": {
+              "title": "أكورديون — accordion",
+              "description": "variant=\"accordion\" — مجموعات قابلة للطي لمسح الكل"
+            },
+            "searchable": {
+              "title": "بحث في بيانات كثيرة",
+              "description": "searchable + onSearch — يطوي الهرم لنتائج مسطّحة (API)"
+            },
+            "loading": {
+              "title": "حالة التحميل",
+              "description": "loading — هيكل عظمي أثناء جلب الـ API"
+            }
+          }
+        },
+        "tagsField": {
+          "title": "حقل الوسوم",
+          "description": "إدخال حر لوسوم متعددة بحد أقصى — وسوم البحث والتصنيفات.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "Enter أو فاصلة للإضافة"
+            }
+          }
+        }
+      }
+    },
+    "dsDateMediaDemos": {
+      "composite": {
+        "availableFromLabel": "متاح اعتبارًا من",
+        "brandColorLabel": "لون الحملة",
+        "campaignFromLabel": "بداية الحملة",
+        "campaignToLabel": "نهاية الحملة",
+        "mediaLabel": "صور الإعلان",
+        "ratingLabel": "تقييم جاهزية العقار"
+      },
+      "date": {
+        "availableFromLabel": "متاح اعتبارًا من",
+        "availableFromDescription": "بدّل بين أم القرى والميلادي — القيمة المخزّنة ISO ميلادية دائمًا.",
+        "contractDateLabel": "تاريخ توقيع العقد"
+      },
+      "dateRange": {
+        "contractFromLabel": "بداية العقد",
+        "contractToLabel": "نهاية العقد"
+      },
+      "file": {
+        "mediaLabel": "صور وفيديو العقار",
+        "mediaDescription": "اسحب صورًا أو فيديو — المعاينات فورية.",
+        "attachmentLabel": "ملف المخطط (PDF/DWG)",
+        "avatarLabel": "الصورة الشخصية"
+      },
+      "color": {
+        "brandColorLabel": "لون التصنيف",
+        "brandColorDescription": "اختر عيّنة، أو المنتقي الأصلي، أو اكتب hex مباشرة."
+      },
+      "rating": {
+        "brokerRatingLabel": "تقييم الوسيط",
+        "serviceRatingLabel": "تقييم الخدمة",
+        "serviceRatingDescription": "أسهم لوحة المفاتيح مدعومة."
+      },
+      "options": {
+        "brandPresets": {
+          "dashboardGreen": "أخضر لوحة التحكم",
+          "blue": "أزرق",
+          "purple": "بنفسجي",
+          "amber": "كهرماني",
+          "red": "أحمر",
+          "emerald": "زمردي"
+        }
+      }
+    },
+    "dsDateMedia": {
+      "description": "تواريخ هجرية وميلادية ونطاقات، رفع وسائط بثلاثة أشكال، منتقي لون، وتقييم نجمي.",
+      "compositeDescription": "جدولة إعلان عقاري: تاريخ هجري + نطاق حملة + معرض صور + لون + تقييم",
+      "components": {
+        "dateField": {
+          "title": "حقل التاريخ",
+          "description": "منتقٍ بتقويمَي أم القرى والميلادي — التخزين ISO ميلادي دائمًا وأرقام لاتينية.",
+          "variants": {
+            "hijri": {
+              "title": "هجري / ميلادي",
+              "description": "calendar=\"hijri\" — التبديل داخل المنتقي"
+            },
+            "gregorian": {
+              "title": "ميلادي بقيمة",
+              "description": "قيمة افتراضية ISO"
+            }
+          }
+        },
+        "dateRangeField": {
+          "title": "نطاق التاريخ",
+          "description": "من/إلى مترابطان — ترتيب التاريخين يُفرض في مخطط zod لا داخل المكوّن.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "بداية ونهاية العقد"
+            }
+          }
+        },
+        "fileField": {
+          "title": "رفع الملفات",
+          "description": "مكوّن واحد بثلاثة أشكال: gallery للوسائط، file للمستندات، avatar للصور الشخصية.",
+          "variants": {
+            "gallery": {
+              "title": "معرض وسائط",
+              "description": "variant=\"gallery\" + maxFiles — سحب وإفلات ومعاينات"
+            },
+            "single": {
+              "title": "مستند مفرد",
+              "description": "variant=\"file\" + maxSizeMB"
+            },
+            "avatar": {
+              "title": "صورة شخصية",
+              "description": "variant=\"avatar\" — بالوضع المستقل بلا نموذج"
+            }
+          }
+        },
+        "colorField": {
+          "title": "منتقي اللون",
+          "description": "عيّنات جاهزة + منتقٍ أصلي + إدخال hex — ألوان التصنيفات والحملات.",
+          "variants": {
+            "presets": {
+              "title": "بعيّنات العلامة",
+              "description": "presets + قطّارة"
+            }
+          }
+        },
+        "ratingField": {
+          "title": "التقييم النجمي",
+          "description": "خمس نجوم مبنية على Radix radio — دعم كامل للوحة المفاتيح.",
+          "variants": {
+            "basic": {
+              "title": "أساسي",
+              "description": "بقيمة وبلا قيمة"
+            }
+          }
+        }
+      }
+    },
+    "dsFormLayoutDemos": {
+      "steps": {
+        "basic": {
+          "label": "البيانات الأساسية",
+          "description": "النوع والعنوان"
+        },
+        "price": {
+          "label": "السعر",
+          "description": "المبلغ والسداد"
+        },
+        "location": {
+          "label": "الموقع",
+          "description": "المدينة والحي"
+        },
+        "media": {
+          "label": "الصور",
+          "description": "الوسائط"
+        },
+        "review": {
+          "label": "المراجعة",
+          "description": "تأكيد ونشر"
+        }
+      },
+      "permGroups": {
+        "properties": {
+          "label": "العقارات",
+          "description": "سجل العقارات وقوائم العرض"
+        },
+        "finance": {
+          "label": "المالية",
+          "description": "الفواتير والدفعات والعمولات"
+        }
+      },
+      "permItems": {
+        "propertiesview": "عرض",
+        "propertiesedit": "تعديل",
+        "propertiesdelete": "حذف",
+        "financeview": "عرض",
+        "financeinvoice": "إصدار فواتير",
+        "financeapprove": "اعتماد صرف"
+      },
+      "permissionMatrix": {
+        "rolePermissionsLabel": "صلاحيات الدور"
+      },
+      "composite": {
+        "ownerSectionTitle": "بيانات المالك",
+        "ownerSectionDescription": "تُستخدم في العقد والفاتورة الضريبية.",
+        "ownerNameLabel": "اسم المالك",
+        "ownerPhoneLabel": "جوال المالك",
+        "pricingSectionTitle": "التسعير",
+        "priceLabel": "السعر المطلوب",
+        "cityLabel": "المدينة",
+        "saveButton": "حفظ البيانات",
+        "cancelButton": "إلغاء",
+        "ownerNameRequired": "اسم المالك مطلوب",
+        "priceRequired": "السعر مطلوب",
+        "priceInvalid": "أدخل سعرًا صحيحًا"
+      },
+      "sectionRow": {
+        "sectionTitle": "بيانات أساسية",
+        "sectionDescription": "قسم بعنوان ووصف — bare بلا بطاقة.",
+        "nameLabel": "الاسم",
+        "phoneLabel": "الجوال",
+        "priceLabel": "السعر"
+      },
+      "repeater": {
+        "invoiceLinesLabel": "بنود الفاتورة",
+        "addLineLabel": "إضافة بند",
+        "descriptionLabel": "وصف البند",
+        "descriptionPlaceholder": "وصف البند",
+        "qtyLabel": "الكمية",
+        "unitPriceLabel": "سعر الوحدة",
+        "defaultDescription": "أتعاب وساطة عقارية"
+      },
+      "formSheet": {
+        "tenantSectionTitle": "المستأجر",
+        "tenantNameLabel": "اسم المستأجر",
+        "tenantIdLabel": "رقم الهوية",
+        "valueDurationSectionTitle": "القيمة والمدة",
+        "annualRentLabel": "الإيجار السنوي",
+        "commissionLabel": "العمولة",
+        "startDateLabel": "تاريخ البداية",
+        "newContractButton": "عقد جديد",
+        "viewOnlyButton": "عرض فقط",
+        "createTitle": "عقد إيجار",
+        "createDescription": "أدخل بيانات العقد ثم احفظ.",
+        "createBadge": "جديد",
+        "viewTitle": "عقد — عرض فقط",
+        "viewBadge": "عرض"
+      },
+      "crudDialog": {
+        "addClientButton": "إضافة عميل",
+        "editClientButton": "تعديل عميل",
+        "createTitle": "إضافة عميل",
+        "createDescription": "أدخل بيانات العميل ثم احفظ.",
+        "clientNameLabel": "اسم العميل",
+        "clientPhoneLabel": "الجوال",
+        "budgetLabel": "الميزانية"
+      },
+      "wizard": {
+        "typeTitle": "نوع العقار",
+        "typeDescription": "اختر النوع وأدخل العنوان",
+        "priceTitle": "السعر والمدينة",
+        "priceDescription": "المبلغ والمدينة المستهدفة",
+        "reviewTitle": "المراجعة",
+        "reviewDescription": "تأكيد ونشر",
+        "propertyTypeLabel": "نوع العقار",
+        "titleLabel": "العنوان",
+        "priceLabel": "السعر المطلوب",
+        "cityLabel": "المدينة",
+        "publishButton": "نشر الإعلان",
+        "reviewSummaryTitle": "ملخّص قبل النشر",
+        "reviewType": "النوع",
+        "reviewTitle2": "العنوان",
+        "reviewPrice": "السعر",
+        "reviewCity": "المدينة"
+      },
+      "stepper": {
+        "publishButton": "نشر الإعلان",
+        "finishButton": "إنهاء"
+      },
+      "options": {
+        "propertyTypes": {
+          "villa": "فيلا",
+          "apartment": "شقة",
+          "land": "أرض",
+          "shop": "محل تجاري"
+        },
+        "cities": {
+          "riyadh": "الرياض",
+          "jeddah": "جدة",
+          "dammam": "الدمام"
+        },
+        "selectCities": {
+          "riyadh": "الرياض",
+          "jeddah": "جدة"
+        }
+      },
+      "validation": {
+        "ownerNameRequired": "اسم المالك مطلوب",
+        "priceRequired": "السعر مطلوب",
+        "pricePositive": "أدخل سعرًا صحيحًا",
+        "tenantNameRequired": "اسم المستأجر مطلوب",
+        "tenantIdInvalid": "رقم هوية غير صحيح",
+        "annualRentRequired": "قيمة الإيجار مطلوبة",
+        "annualRentPositive": "أدخل مبلغًا صحيحًا",
+        "startDateRequired": "تاريخ البداية مطلوب",
+        "clientNameRequired": "اسم العميل مطلوب",
+        "phoneInvalid": "الجوال يبدأ بـ 05 ويتكوّن من 10 أرقام",
+        "budgetRequired": "الميزانية مطلوبة",
+        "budgetPositive": "أدخل مبلغًا صحيحًا",
+        "propertyTypeRequired": "اختر نوع العقار",
+        "titleRequired": "العنوان مطلوب",
+        "wizardPriceRequired": "السعر مطلوب",
+        "wizardPricePositive": "أدخل سعرًا صحيحًا",
+        "cityRequired": "المدينة مطلوبة"
+      }
+    },
+    "dsFormLayout": {
+      "description": "لبنات بناء تخطيط النموذج - قسم النموذج، صف النموذج، إجراءات النموذج، خطوة النموذج، معالج النموذج، ورقة النموذج، مربع حوار النموذج، حقل التكرار، مصفوفة الأذونات.",
+      "compositeDescription": "نموذج بيانات مالك كامل: Form Section + Form Row + Currency Field + Phone Field + Form Actions معًا",
+      "components": {
+        "formSection": {
+          "title": "Form Section + Form Row + Form Actions",
+          "description": "حاوية قسم بعنوان ووصف وبطاقة اختيارية — Form Row يتحكّم في تخطيط الأعمدة.",
+          "variants": {
+            "basic": {
+              "title": "قسم وصف وإجراءات",
+              "description": "bare + columns={2} + FormActions"
+            }
+          }
+        },
+        "formStepper": {
+          "title": "Form Stepper + Form Stepper Nav",
+          "description": "شريط تقدّم متعدد الخطوات مع أزرار التنقّل — نمطان كامل ومضغوط.",
+          "variants": {
+            "full": {
+              "title": "خطوات كاملة",
+              "description": "جميع الخطوات مرئية مع أيقونات وأوصاف"
+            },
+            "compact": {
+              "title": "خطوات مضغوطة",
+              "description": "شريط مؤشر خطوات مكثّف"
+            }
+          }
+        },
+        "formWizard": {
+          "title": "Form Wizard",
+          "description": "معالج نماذج متعدد الخطوات مع تحقّق لكل خطوة — تنقّل جانبي + محتوى الخطوة.",
+          "variants": {
+            "basic": {
+              "title": "معالج إعلان عقاري",
+              "description": "3 خطوات: النوع + السعر + المراجعة"
+            }
+          }
+        },
+        "repeaterField": {
+          "title": "Repeater Field",
+          "description": "قائمة ديناميكية من مجموعات صفوف قابلة للتكرار — إضافة وحذف عناصر بحدود دنيا وقصوى.",
+          "variants": {
+            "basic": {
+              "title": "بنود الفاتورة",
+              "description": "صفوف الوصف والكمية وسعر الوحدة"
+            }
+          }
+        },
+        "permissionMatrix": {
+          "title": "Permission Matrix",
+          "description": "شبكة صلاحيات الدور — مجموعات بعناصر وخانات اختيار للتحكّم الدقيق في الوصول.",
+          "variants": {
+            "basic": {
+              "title": "صلاحيات الدور",
+              "description": "مجموعات مع أيقونة + وصف + عناصر الصلاحية"
+            }
+          }
+        },
+        "formSheet": {
+          "title": "Form Sheet",
+          "description": "لوحة نماذج جانبية — وضعا الإنشاء والعرض مع عنوان وشارة وأيقونة.",
+          "variants": {
+            "basic": {
+              "title": "لوحة عقد إيجار",
+              "description": "وضعا create + view مع تحقّق المخطط"
+            }
+          }
+        },
+        "crudFormDialog": {
+          "title": "Crud Form Dialog",
+          "description": "حوار نافذة لعمليات CRUD — وضعا الإنشاء والتعديل مع تخطيط شبكة الأعمدة.",
+          "variants": {
+            "basic": {
+              "title": "حوار CRUD للعميل",
+              "description": "وضعا create + edit مع columns={2}"
+            }
+          }
+        }
+      }
+    },
+    "dsCardsDemos": {
+      "composite": {
+        "q3RevenueTitle": "إيرادات الربع الثالث",
+        "q3RevenueHint": "92% من الهدف الفصلي",
+        "totalSalesTitle": "إجمالي المبيعات",
+        "totalSalesHint": "وحدة بيعت هذا الربع",
+        "occupancyRateTitle": "نسبة الإشغال",
+        "occupancyRateHint": "+3% مقارنة بالربع الماضي",
+        "todaysTasksTitle": "مهام اليوم",
+        "todaysTasksHint": "7 عالية الأولوية",
+        "totalRevenueTitle": "إجمالي الإيرادات",
+        "totalRevenueSubtitle": "مقارنة بالربع السابق",
+        "newContractsTitle": "عقود جديدة",
+        "platformVisitsTitle": "زيارات المنصة",
+        "avgDealValueTitle": "متوسط قيمة الصفقة",
+        "salesTeamPerformance": "أداء فريق المبيعات — الربع الثالث",
+        "cityDistributionTitle": "توزيع العقارات بالمدن",
+        "brokers": {
+          "ahmad": "أحمد الحربي",
+          "sara": "سارة المالكي",
+          "mohammad": "محمد العتيبي",
+          "fatima": "فاطمة الزهراني",
+          "khalid": "خالد الدوسري"
+        },
+        "cities": {
+          "riyadh": "الرياض",
+          "jeddah": "جدة",
+          "dammam": "الدمام",
+          "makkah": "مكة",
+          "makkahAlmukarramah": "مكة المكرمة",
+          "madinah": "المدينة المنورة",
+          "other": "أخرى"
+        }
+      },
+      "statCard": {
+        "totalPropertiesTitle": "إجمالي العقارات",
+        "totalPropertiesSubtitle": "هذا الشهر",
+        "activeClientsTitle": "عملاء نشطون",
+        "pendingRequestsTitle": "طلبات معلّقة",
+        "pendingRequestsSubtitle": "انخفاض جيد",
+        "monthlyRevenueTitle": "إيرادات الشهر",
+        "dueCommissionsTitle": "عمولات مستحقة",
+        "dueCommissionsSubtitle": "قيد التحصيل",
+        "residentialUnitsTitle": "وحدات سكنية",
+        "residentialUnitsSubtitle": "إجمالي المخزون",
+        "commercialUnitsTitle": "وحدات تجارية",
+        "commercialUnitsSubtitle": "مكاتب ومحلات",
+        "monthlyCommissionsTitle": "عمولات الشهر",
+        "expiringContractsTitle": "عقود تنتهي",
+        "expiringContractsSubtitle": "خلال 30 يومًا",
+        "openComplaintsTitle": "شكاوى مفتوحة",
+        "openComplaintsSubtitle": "تحسّن ملحوظ",
+        "todaysViewingsTitle": "معاينات اليوم",
+        "todaysViewingsSubtitle": "مجدولة لهذا اليوم",
+        "dealRank1": "صفقة — المرتبة الأولى",
+        "dealRank2": "صفقة — المرتبة الثانية",
+        "dealRank3": "صفقة — المرتبة الثالثة",
+        "dealRank4": "صفقة — المرتبة الرابعة"
+      },
+      "sparkCard": {
+        "signedContractsTitle": "عقود موقّعة",
+        "conversionRateTitle": "نسبة التحويل",
+        "todaysVisitsTitle": "زيارات اليوم",
+        "todaysVisitsSubtitle": "مقارنة بالأمس",
+        "incomingInquiriesTitle": "استفسارات واردة",
+        "scheduledViewingsTitle": "معاينات مجدولة",
+        "scheduledViewingsSubtitle": "5 اليوم + 13 هذا الأسبوع",
+        "clientCallsTitle": "مكالمات العملاء",
+        "leadingFinanceRequestsTitle": "طلبات التمويل الرائدة",
+        "leadingFinanceRequestsSubtitle": "تراجع مقارنة بالشهر الماضي",
+        "avgClosingTimeTitle": "متوسط مدة الإقفال",
+        "avgClosingTimeUnit": " يوم",
+        "avgClosingTimeSubtitle": "ارتفاع يستدعي المتابعة"
+      },
+      "gradientCard": {
+        "occupancyRateHint": "+3% هذا الشهر",
+        "netProfitTitle": "صافي الأرباح",
+        "netProfitHint": "ربع سنوي",
+        "activeCampaignsTitle": "حملات نشطة",
+        "activeCampaignsHint": "3 تنتهي هذا الأسبوع",
+        "yearlyRevenueGoalTitle": "هدف الإيرادات السنوي",
+        "yearlyRevenueGoalHint": "74% من هدف الـ 11.3M",
+        "soldUnitsGoalTitle": "هدف الوحدات المباعة",
+        "soldUnitsGoalHint": "82% من هدف الـ 150 وحدة",
+        "newClientsGoalTitle": "هدف العملاء الجدد",
+        "newClientsGoalHint": "91% من هدف الـ 340 عميل",
+        "commissionsGoalTitle": "هدف العمولات",
+        "commissionsGoalHint": "68% من هدف الـ 3.1M",
+        "netProfitQ3Title": "صافي الأرباح — الربع الثالث 2025",
+        "netProfitQ3Hint": "+22.6% مقارنة بالربع الثالث 2024",
+        "newContractsHint": "هذا الربع",
+        "closingRateTitle": "معدّل الإغلاق",
+        "closingRateHint": "من إجمالي الفرص"
+      },
+      "progressCard": {
+        "brokersLeaderboardTitle": "لوحة أداء الوسطاء",
+        "q32025": "الربع الثالث 2025",
+        "deals": "صفقة",
+        "slaTitle": "مستويات الخدمة — SLA",
+        "sla1": "استجابة العملاء (< 2 ساعة)",
+        "sla2": "توثيق العقود (< 24 ساعة)",
+        "sla3": "معالجة الطلبات (< 48 ساعة)",
+        "sla4": "معاينات منجزة (الأسبوع)",
+        "sla5": "دفعات معالجة (< 5 أيام)"
+      },
+      "segmentBar": {
+        "portfolioDistributionTitle": "توزيع المحفظة العقارية",
+        "residential": "سكني",
+        "commercial": "تجاري",
+        "lands": "أراضٍ",
+        "industrial": "صناعي",
+        "residentialUnitsByCityTitle": "توزيع الوحدات السكنية بالمدن",
+        "residentialUnits2025": "الوحدات السكنية — 2025",
+        "commercialUnits2025": "الوحدات التجارية — 2025",
+        "available": "متاح",
+        "negotiation": "قيد التفاوض",
+        "sold": "مباع",
+        "rented": "مؤجّر"
+      },
+      "trendPill": {
+        "monthlyComparison": "مقارنة بالشهر السابق",
+        "requestsDecline": "انخفاض في الطلبات",
+        "thisMonth": "هذا الشهر",
+        "noticeableDecline": "تراجع ملحوظ",
+        "unwantedIncrease": "ارتفاع غير مرغوب",
+        "highestLevel": "أعلى مستوى",
+        "closingTime": "مدة إغلاق الصفقة",
+        "closingTimeUnit": "47 يوم",
+        "newClients": "عملاء جدد"
+      },
+      "reportToolbar": {
+        "thisMonth": "هذا الشهر",
+        "thisQuarter": "هذا الربع",
+        "thisYear": "هذا العام",
+        "financialReport": "التقرير المالي",
+        "selectedPeriod": "الفترة المختارة",
+        "csvExported": "تم تصدير التقرير CSV",
+        "financialPerformanceReport": "تقرير الأداء المالي",
+        "reportSummary": "ملخص شامل للإيرادات والعمولات —",
+        "exported": "تم تصدير التقرير",
+        "netProfit": "صافي الربح",
+        "dealsCount": "عدد الصفقات",
+        "dealsValue": "124 صفقة",
+        "sar1": "4,250,000 ر.س",
+        "sar2": "1,812,000 ر.س",
+        "sar3": "1,180,000 ر.س"
+      },
+      "topValueList": {
+        "highestValueProjects": "أعلى المشاريع قيمة",
+        "project1Title": "مشروع النرجس السكني",
+        "project1Meta": "الرياض",
+        "project2Title": "أبراج الواجهة البحرية",
+        "project2Meta": "جدة",
+        "project3Title": "مجمع الياسمين التجاري",
+        "project3Meta": "الرياض",
+        "project4Title": "ضاحية الشاطئ",
+        "project4Meta": "الدمام",
+        "highestValueLands": "أعلى الأراضي قيمة",
+        "land1Title": "أرض تجارية — طريق الملك فهد",
+        "land1Meta": "الرياض · تجاري",
+        "land2Title": "قطعة سكنية — حي الشاطئ",
+        "land2Meta": "جدة · سكني",
+        "land3Title": "أرض صناعية — المدينة الصناعية",
+        "land3Meta": "الدمام · صناعي",
+        "highestValue": "أعلى قيمة",
+        "onlyProjectTitle": "مشروع واحد فقط",
+        "onlyProjectMeta": "أبها"
+      },
+      "complianceBar": {
+        "msg1": "بيانات هذا التقرير موثّقة ومتوافقة مع متطلبات الهيئة العامة للعقار.",
+        "reag": "الهيئة العامة للعقار",
+        "zatca": "زاتكا",
+        "ejar": "إيجار",
+        "housing": "وزارة الإسكان",
+        "synced5m": "آخر مزامنة: قبل 5 دقائق",
+        "msg2": "جميع عقود الإيجار موثّقة ومتوافقة مع منصة إيجار.",
+        "synced3m": "آخر مزامنة: قبل 3 دقائق",
+        "msg3": "بيانات 6 عقارات قيد المراجعة من قِبل زاتكا — قد تستغرق 24 ساعة.",
+        "zatcaReview": "زاتكا — قيد المراجعة",
+        "checked18m": "آخر تحقق: قبل 18 دقيقة",
+        "msg4": "3 عقارات بحاجة إلى تجديد رخصة البلدية — تنتهي خلال 7 أيام.",
+        "urgentAction": "رخصة البلدية — إجراء عاجل",
+        "attentionRequired": "يستحق الانتباه"
+      }
+    },
+    "dsCards": {
+      "description": "بطاقات KPI بكل أشكالها: قياسية وبمخطط خلفي وبتدرّج، مع أشرطة تقدّم وتوزيع ورقاقات اتجاه.",
+      "compositeDescription": "لوحة تحليلات الوساطة الشاملة: أهداف بتدرّج + موجات اتجاه + أداء الفريق + توزيع المدن",
+      "components": {
+        "statCard": {
+          "title": "بطاقة المؤشر",
+          "description": "العمود الفقري لصفحات التقارير — ستة ألوان تمييز واتجاه تغيّر والمبالغ عبر amount + amountCurrency.",
+          "variants": {
+            "accents": {
+              "title": "ألوان التمييز والاتجاه",
+              "description": "accent + change/changeType"
+            },
+            "currency": {
+              "title": "بطاقات مالية",
+              "description": "amount + amountCurrency — يُعرض عبر <Amount>"
+            },
+            "fullPalette": {
+              "title": "شبكة الألوان الستة كاملةً",
+              "description": "عرض كامل للـ 6 accents بسيناريوهات عقارية حقيقية"
+            },
+            "leaderboard": {
+              "title": "لوحة الوسطاء الأكثر مبيعًا",
+              "description": "بطاقات ترتيب بدون نسبة تغيّر — subtitle كلقب"
+            }
+          }
+        },
+        "sparkStatCard": {
+          "title": "بطاقة الشرارة",
+          "description": "مؤشر بمخطط خلفي حي — مساحي أو أعمدة عبر chart، مع وحدة وعملة اختيارية.",
+          "variants": {
+            "area": {
+              "title": "مخطط مساحي",
+              "description": "الافتراضي — data من الأقدم للأحدث"
+            },
+            "bar": {
+              "title": "مخطط أعمدة",
+              "description": "chart=\"bar\" + unit/currency"
+            },
+            "dailyTracking": {
+              "title": "متابعة النشاط اليومي",
+              "description": "4 مؤشرات لحظية: زيارات · استفسارات · معاينات · مكالمات"
+            },
+            "negativeTrend": {
+              "title": "مؤشرات تحتاج مراجعة",
+              "description": "اتجاهات سلبية موثّقة: rose + amber"
+            }
+          }
+        },
+        "gradientStatCard": {
+          "title": "بطاقة التدرّج",
+          "description": "بطاقة بارزة بخلفية متدرّجة — أربعة variants للأرقام البطلة في أعلى الصفحات.",
+          "variants": {
+            "variants": {
+              "title": "الأشكال الأربعة",
+              "description": "emerald · blue · violet · slate"
+            },
+            "goals": {
+              "title": "أهداف الربع — تتبّع الإنجاز",
+              "description": "hint يعرض النسبة المئوية من الهدف الفصلي"
+            },
+            "hero": {
+              "title": "بطاقة بطل عريضة + جانبية",
+              "description": "col-span-2 للمؤشر الرئيسي بجانب مؤشرين مساندين"
+            }
+          }
+        },
+        "progressStat": {
+          "title": "شريط التقدّم",
+          "description": "نسبة إنجاز بألوان دلالية وحجمين — اكتمال الملفات ومؤشرات الأداء.",
+          "variants": {
+            "accents": {
+              "title": "ألوان دلالية",
+              "description": "accent: emerald · blue · amber · rose"
+            },
+            "sizes": {
+              "title": "الحجمان",
+              "description": "size=\"sm\" · size=\"md\""
+            },
+            "teamLeaderboard": {
+              "title": "لوحة أداء الوسطاء",
+              "description": "أشرطة مُصنّفة مع أسماء وترتيب ونسب مئوية"
+            },
+            "sla": {
+              "title": "مستويات الخدمة SLA",
+              "description": "أشرطة بتسميات وصفية وألوان حالة (جيد / تحذير / حرج)"
+            }
+          }
+        },
+        "segmentBar": {
+          "title": "شريط التوزيع",
+          "description": "توزيع نسبي مقسّم بألوان مع وسيلة إيضاح — بديل الدونات في المساحات الضيقة.",
+          "variants": {
+            "legend": {
+              "title": "مع وسيلة الإيضاح",
+              "description": "showLegend + title"
+            },
+            "cityDistribution": {
+              "title": "توزيع الوحدات بالمدن الرئيسية",
+              "description": "5 مدن + فئة أخرى بالأرقام الفعلية"
+            },
+            "listingStatus": {
+              "title": "حالات العقارات المُدرجة — مقارنة الفئتين",
+              "description": "شريطا سكني/تجاري بحالات متاح/مؤجر/مباع/قيد التفاوض"
+            }
+          }
+        },
+        "trendPill": {
+          "title": "رقاقة الاتجاه",
+          "description": "صعود أو هبوط بنسبة ملوّنة — تُستخدم داخل البطاقات وخارجها.",
+          "variants": {
+            "upDown": {
+              "title": "صعود وهبوط",
+              "description": "direction + value + subtitle"
+            },
+            "inContext": {
+              "title": "داخل شبكة مؤشرات مصغّرة",
+              "description": "الرقاقة في سياقها الطبيعي: صف مؤشر قصير + pill"
+            }
+          }
+        },
+        "reportToolbar": {
+          "title": "شريط أدوات التقارير",
+          "description": "منتقي الفترة + قائمة تصدير CSV/طباعة — مشترك في كل صفحات التقارير والتحليلات.",
+          "variants": {
+            "periodExport": {
+              "title": "منتقي فترة + تصدير",
+              "description": "periods + period + onPeriodChange + onExportCsv"
+            },
+            "richHeader": {
+              "title": "رأس تقرير متكامل",
+              "description": "شريط الأدوات مدمج مع عنوان وملخص KPI مصغّر"
+            }
+          }
+        },
+        "complianceBar": {
+          "title": "شريط التوافق",
+          "description": "توثيق امتثال التقارير بجهات الاعتماد وآخر مزامنة.",
+          "variants": {
+            "basic": {
+              "title": "أساسي — موثّق ومتوافق",
+              "description": "message + badges + syncedAt"
+            },
+            "multiState": {
+              "title": "حالات امتثال متعددة",
+              "description": "موثّق (أخضر) · قيد المراجعة (أصفر) · إجراء عاجل (أحمر)"
+            }
+          }
+        },
+        "topValueListCard": {
+          "title": "لوحة أعلى قيمة",
+          "description": "قائمة مرتّبة تنازليًّا بشريط نسبة خلفي وتاج للصدارة — نموذج عرض واحد { id, title, meta, value }.",
+          "variants": {
+            "projects": {
+              "title": "أساسي — أعلى المشاريع قيمة",
+              "description": "items مرتّبة تنازليًّا؛ الشريط نسبة إلى items[0]"
+            },
+            "lands": {
+              "title": "بيانات الأراضي — نفس المكوّن",
+              "description": "meta يحمل «المدينة · التقسيم» بدل المدينة وحدها"
+            },
+            "single": {
+              "title": "عنصر واحد",
+              "description": "الشريط يمتلئ 100% والتاج للصدارة"
+            }
+          }
+        }
+      }
+    },
+    "dsTables": {
+      "description": "محرّك DataGrid المدفوع بالمخططات — بحث وفلاتر سريعة وتحديد صفوف وتصدير، بأشكال حقيقية من المشروع.",
+      "compositeDescription": "جدول العقود الكامل: بحث + فلترة سريعة بالحالة + تحديد صفوف + تصدير CSV",
+      "components": {
+        "dataGrid": {
+          "title": "الجدول الكامل",
+          "description": "محرّك موحّد يقرأ config من config/tables — كل الأعمدة والفلاتر والإجراءات من المخطط.",
+          "variants": {
+            "clientsGrid": {
+              "title": "جدول العملاء — كل أنواع الخلايا",
+              "description": "user-info · status-badge · phone · count-badge · date — من clientColumns"
+            },
+            "leadsGrid": {
+              "title": "جدول العملاء المحتملين — فلتر مرحلة",
+              "description": "quickFilters مختلفة (المرحلة بدل الحالة) من leadColumns"
+            }
+          }
+        },
+        "embeddedGrid": {
+          "title": "الجدول المدمج",
+          "description": "وضع الدمج داخل لوحة رئيسية — بلا شريط أدوات ولا ترقيم ولا غلاف بطاقة.",
+          "variants": {
+            "embeddedList": {
+              "title": "قائمة مدمجة في بطاقة",
+              "description": "toolbar={false} pagination={false} frame=\"none\""
+            }
+          }
+        }
+      }
+    },
+    "dsTablesDemos": {
+      "viewAction": "عرض",
+      "latestContracts": "أحدث العقود"
+    },
+    "dsChartsDemos": {
+      "revenue": "الإيرادات",
+      "expenses": "المصروفات",
+      "profit": "الأرباح",
+      "inflow": "التدفق الداخل",
+      "outflow": "التدفق الخارج",
+      "incomeTitle": "الإيرادات والمصروفات والأرباح",
+      "sourceDistribution": "توزيع مصادر الإيراد",
+      "salesQ1": "الربع 1",
+      "salesQ2": "الربع 2",
+      "salesQ3": "الربع 3",
+      "salesQ4": "الربع 4",
+      "jan": "يناير",
+      "feb": "فبراير",
+      "mar": "مارس",
+      "apr": "أبريل",
+      "may": "مايو",
+      "jun": "يونيو",
+      "jul": "يوليو",
+      "aug": "أغسطس",
+      "sep": "سبتمبر",
+      "oct": "أكتوبر",
+      "nov": "نوفمبر",
+      "dec": "ديسمبر",
+      "periodAnnual": "سنوي",
+      "periodQuarterly": "ربع سنوي",
+      "periodMonthly": "شهري",
+      "periodDaily": "يومي",
+      "periodWeekly": "أسبوعي",
+      "salesTitle": "المبيعات",
+      "stats": "الإحصائيات",
+      "salesStatsTitle": "إحصائيات المبيعات",
+      "propertySales": "مبيعات العقارات",
+      "rentalCommissions": "عمولات الإيجار",
+      "otherRevenues": "إيرادات أخرى",
+      "range7d": "7 أيام",
+      "range30d": "30 يومًا",
+      "range12m": "12 شهرًا",
+      "daySat": "السبت",
+      "daySun": "الأحد",
+      "dayMon": "الاثنين",
+      "dayTue": "الثلاثاء",
+      "dayWed": "الأربعاء",
+      "dayThu": "الخميس",
+      "dayFri": "الجمعة",
+      "week1": "أ1",
+      "week2": "أ2",
+      "week3": "أ3",
+      "week4": "أ4",
+      "week5": "أ5",
+      "week6": "أ6",
+      "salesReportTitle": "تقرير المبيعات",
+      "sales2022": "المبيعات 2022",
+      "vsLastYear": "مقابل العام الماضي",
+      "realtimeCustomers": "العملاء اللحظيون",
+      "customers": "العملاء",
+      "male": "ذكور",
+      "female": "إناث",
+      "ageGenderTitle": "الفئة العمرية والجنس",
+      "total": "الإجمالي",
+      "rangeQuarter": "ربعي",
+      "rangeSemester": "نصف سنوي",
+      "activity": "النشاط",
+      "onlineUsers": "المستخدمون المتصلون",
+      "totalRevenue": "إجمالي الإيراد",
+      "cashFlow": "التدفق النقدي",
+      "last6Months": "آخر 6 أشهر — داخل ومخرج"
+    },
+    "dsCharts": {
+      "description": "رسوم recharts داخل ChartFrame مع طقم الثيم — تلميح موحّد وإيضاح ولوحة ألوان وتنسيق عملة مضغوط.",
+      "compositeDescription": "لوحة تحليل مالي: مخطط مركّب للإيرادات + دونات مصادر الإيراد جنبًا إلى جنب",
+      "components": {
+        "composedChart": {
+          "title": "المخطط المركّب",
+          "description": "أعمدة الإيراد والمصروف مع خط الأرباح — نمط لوحة التقارير المالية.",
+          "variants": {
+            "barLine": {
+              "title": "أعمدة + خط",
+              "description": "Bar × 2 + Line داخل ChartFrame + ChartTip بتنسيق ريال"
+            }
+          }
+        },
+        "seriesReportChart": {
+          "title": "لوحة تقرير السلاسل",
+          "description": "لوحة تقرير زمنية موحّدة: رأس بعنوان وشارات وسيلة إيضاح قابلة للتبديل ومبدّل نطاق، ثم جسم الرسم. النوع (خطي · مساحي · أعمدة) خاصية واحدة — الشكل والحالة يُداران داخل المكوّن، فلا يُعاد بناؤهما في كل صفحة.",
+          "variants": {
+            "line": {
+              "title": "kind=\"line\"",
+              "description": "خطوط متقطّعة — للاتجاه عبر الزمن"
+            },
+            "area": {
+              "title": "kind=\"area\"",
+              "description": "مساحي بتدرّج لوني لكل سلسلة — للحجم التراكمي"
+            },
+            "bar": {
+              "title": "kind=\"bar\"",
+              "description": "أعمدة متجاورة — للمقارنة بين الفترات"
+            }
+          }
+        },
+        "areaChart": {
+          "title": "المخطط المساحي",
+          "description": "رسوم مساحية مبنيّة يدويًا داخل ChartFrame — رأس بمؤشر KPI ومبدّل نطاق، بنمطَي عرض (مساحي بتدرّج · مساحي متعرّج).",
+          "variants": {
+            "gradient": {
+              "title": "مساحي بتدرّج",
+              "description": "AreaChart مساحي ناعم بتدرّج + KPI ومبدّل نطاق (يومي · أسبوعي · سنوي) وتلميح بتنسيق ريال"
+            },
+            "step": {
+              "title": "مساحي متعرّج",
+              "description": "AreaChart خط متعرّج بتعبئة خفيفة + KPI ومؤشر تغيّر — للاتجاه اللحظي"
+            }
+          }
+        },
+        "barChart": {
+          "title": "مخطط الأعمدة",
+          "description": "أعمدة أفقية لتصنيفات المصروفات — layout=\"vertical\".",
+          "variants": {
+            "horizontal": {
+              "title": "أعمدة أفقية",
+              "description": "layout=\"vertical\" — للتصنيفات الطويلة"
+            },
+            "vertical": {
+              "title": "أعمدة رأسية",
+              "description": "VerticalBarsChart — أعمدة قيمة بأطراف دائرية فوق مسار خلفية يبلغ سقف المحور، مع مبدّل نطاق زمني مقسّم (ربعي · نصف سنوي · سنوي)"
+            }
+          }
+        },
+        "pieChart": {
+          "title": "المخطط الدائري",
+          "description": "دونات مصادر الإيراد بلوحة ألوان الثيم ووسيلة إيضاح.",
+          "variants": {
+            "donutLegend": {
+              "title": "دونات + إيضاح",
+              "description": "Pie + Cell لكل شريحة + ChartLegend"
+            }
+          }
+        },
+        "chartCard": {
+          "title": "بطاقة الرسم",
+          "description": "الغلاف الرسمي للرسوم — عنوان ووصف وزر إجراء في الزاوية حول أي ChartFrame.",
+          "variants": {
+            "official": {
+              "title": "غلاف رسمي",
+              "description": "title + description + children (ChartFrame)"
+            }
+          }
+        }
+      }
+    },
+    "dsDetailViewDemos": {
+      "forSale": "معروض للبيع",
+      "duplexVilla": "فيلا دوبلكس — حي الياسمين",
+      "sqm": "م²",
+      "rooms": "غرف",
+      "floors": "أدوار",
+      "builtYear": "سنة البناء",
+      "location": "الموقع",
+      "riyadhYasmin": "الرياض · حي الياسمين",
+      "owner": "المالك",
+      "khalidAlmutairi": "خالد المطيري",
+      "askingPrice": "السعر المطلوب",
+      "sidebar": "شريط جانبي (bar)",
+      "underline": "خط سفلي (underline)",
+      "dot": "نقطة (dot)",
+      "action": "إجراء",
+      "withAction": "مع إجراء في الطرف",
+      "contractData": "بيانات العقد",
+      "contractNumber": "رقم العقد",
+      "tenant": "المستأجر",
+      "duration": "المدة",
+      "oneYear": "سنة واحدة",
+      "property": "عقار",
+      "client": "عميل",
+      "contract": "عقد",
+      "occupancy": "إشغال",
+      "referenceNumber": "الرقم المرجعي",
+      "city": "المدينة",
+      "riyadh": "الرياض",
+      "area": "المساحة",
+      "price": "السعر",
+      "revenue": "الإيرادات",
+      "newContracts": "عقود جديدة",
+      "pendingRequests": "طلبات معلّقة",
+      "mobile": "الجوال",
+      "totalBeforeTax": "الإجمالي قبل الضريبة",
+      "vat": "ضريبة القيمة المضافة (15%)",
+      "totalDue": "الإجمالي المستحق",
+      "contractCreated": "تم إنشاء العقد",
+      "contractCreatedMeta": "2026/07/01 · خالد",
+      "managementApproval": "اعتماد الإدارة",
+      "afterDocReview": "بعد مراجعة المستندات",
+      "waitingTenantSignature": "بانتظار توقيع المستأجر",
+      "sentForSignature": "مُرسل للتوقيع",
+      "activationAndArchiving": "التفعيل والأرشفة"
+    },
+    "dsDetailView": {
+      "description": "لبنات عرض التفاصيل المشتركة (properties/[id] · projects/[id] · …) + Amount — عرض المبالغ المعتمد.",
+      "compositeDescription": "بطاقة تفاصيل عقار: SurfaceCard + SectionTitle + StatCell + InfoRow + Amount معًا",
+      "components": {
+        "money": {
+          "title": "عرض المبلغ",
+          "description": "العارض المعتمد للمبالغ (Amount) — عملة إلزامية، أرقام لاتينية ورمز العملة، مختصر حسب السياق (kpi / list / table) وكامل في التفاصيل.",
+          "variants": {
+            "sizesAndFormats": {
+              "title": "سياقات وصيغ",
+              "description": "context + compact — القواعد في docs/amount-display"
+            }
+          }
+        },
+        "sectionTitle": {
+          "title": "عنوان القسم",
+          "description": "ترويسة قسم بثلاثة أنماط: شريط جانبي، خط سفلي، نقطة — مع إجراء اختياري.",
+          "variants": {
+            "threeStyles": {
+              "title": "الأنماط الثلاثة",
+              "description": "variant: bar · underline · dot + action"
+            }
+          }
+        },
+        "surfaceCard": {
+          "title": "بطاقة السطح",
+          "description": "حاوية بطاقة موحّدة لأقسام صفحات التفاصيل — إطار وخلفية متسقان.",
+          "variants": {
+            "detailSection": {
+              "title": "قسم تفاصيل",
+              "description": "children + id للتنقّل بالمرساة"
+            }
+          }
+        },
+        "statCell": {
+          "title": "خلية إحصاء",
+          "description": "قيمة + تسمية + أيقونة في خلية مضغوطة — صفوف إحصاءات صفحات التفاصيل.",
+          "variants": {
+            "statRow": {
+              "title": "صف إحصاءات",
+              "description": "icon + value + label + accent"
+            }
+          }
+        },
+        "dataRow": {
+          "title": "صف بيانات",
+          "description": "صف تسمية/قيمة بأيقونة — قوائم البيانات داخل البطاقات.",
+          "variants": {
+            "dataList": {
+              "title": "قائمة بيانات",
+              "description": "icon + label + value"
+            }
+          }
+        },
+        "metricTile": {
+          "title": "بلاطة مقياس",
+          "description": "مقياس بقيمة وتسمية ونسبة تغيّر — نمطان plain و soft.",
+          "variants": {
+            "withDelta": {
+              "title": "مع نسبة تغيّر",
+              "description": "variant: plain · soft + delta + accent"
+            }
+          }
+        },
+        "infoRow": {
+          "title": "صف معلومة",
+          "description": "صف معلومة بأيقونة وقيمة قابلة للنسخ — نمط بطاقة أو صف مجرد.",
+          "variants": {
+            "cardCopy": {
+              "title": "بطاقة + نسخ",
+              "description": "variant: card · bare + copyable + accent"
+            }
+          }
+        },
+        "summaryRow": {
+          "title": "صف الملخّص",
+          "description": "صف ملخّص مالي بأيقونة ولون قيمة — إجماليات الفواتير والعقود.",
+          "variants": {
+            "invoiceSummary": {
+              "title": "ملخّص فاتورة",
+              "description": "icon + label + value + tone"
+            }
+          }
+        },
+        "timeline": {
+          "title": "الخط الزمني",
+          "description": "مسار أحداث رأسي بنغمات حالة — دورة حياة العقود والطلبات.",
+          "variants": {
+            "contractPath": {
+              "title": "مسار عقد",
+              "description": "items[]: icon + title + detail + meta + tone"
+            }
+          }
+        }
+      }
+    },
+    "dsFileManagerDemos": {
+      "storageSpace": "مساحة التخزين",
+      "usedOf": "54.2 GB من 100 GB",
+      "images": "صور",
+      "video": "فيديو",
+      "documents": "مستندات",
+      "other": "أخرى",
+      "root": "الجذر",
+      "realEstateProjects": "المشاريع العقارية",
+      "narjesSuburb": "ضاحية النرجس",
+      "marketingImages": "الصور التسويقية",
+      "activeView": "العرض النشط:",
+      "waterfront": "الواجهة البحرية",
+      "blueprints": "المخططات",
+      "contractsAndDocs": "العقود والمستندات",
+      "financialReport": "تقرير-مالي.pdf",
+      "rightClick": "انقر بالزر الأيمن",
+      "preview": "معاينة",
+      "download": "تنزيل",
+      "delete": "حذف",
+      "towerFacade": "واجهة-البرج.jpg",
+      "buildingPermit": "رخصة-البناء.pdf",
+      "narjesProject": "مشروع النرجس",
+      "itemsCount": "12 عنصرًا"
+    },
+    "dsFileManager": {
+      "description": "أساسات موديول إدارة الملفات: شريط تقدّم، فتات مسار، مبدّل عرض، شجرة مجلدات، قائمة سياق، وعدّاد تخزين.",
+      "compositeDescription": "عدّاد تخزين مجزّأ يجمع Progress + SegmentBar",
+      "components": {
+        "progress": {
+          "title": "شريط التقدّم",
+          "description": "شريط تقدّم RTL-safe للرفع والحصص، مع لون مؤشّر قابل للتخصيص حسب الحالة.",
+          "variants": {
+            "differentStates": {
+              "title": "بنسب وحالات مختلفة",
+              "description": "value + indicatorClassName"
+            }
+          }
+        },
+        "breadcrumb": {
+          "title": "فتات المسار",
+          "description": "شريط مسار قابل للنقر مع فاصل منطقي الاتجاه للتنقّل بين المجلدات.",
+          "variants": {
+            "folderPath": {
+              "title": "مسار مجلدات",
+              "description": "BreadcrumbLink + BreadcrumbPage"
+            }
+          }
+        },
+        "toggleGroup": {
+          "title": "مبدّل العرض",
+          "description": "مجموعة أزرار حصرية لتبديل أوضاع العرض (شبكة/قائمة/جدول/معرض).",
+          "variants": {
+            "modes": {
+              "title": "مبدّل أوضاع",
+              "description": "type=single + value + onValueChange"
+            }
+          }
+        },
+        "tree": {
+          "title": "شجرة المجلدات",
+          "description": "شجرة قابلة للطي بحركة ناعمة (framer-motion) لعرض هرمية المجلدات.",
+          "variants": {
+            "hierarchy": {
+              "title": "شجرة هرمية",
+              "description": "TreeItem + expanded + onToggle"
+            }
+          }
+        },
+        "contextMenu": {
+          "title": "قائمة السياق",
+          "description": "قائمة الزر الأيمن لإجراءات الملفات (معاينة/تنزيل/حذف) مع عنصر مدمّر.",
+          "variants": {
+            "fileActions": {
+              "title": "إجراءات ملف",
+              "description": "ContextMenuItem + variant=destructive"
+            }
+          }
+        },
+        "fileCard": {
+          "title": "بطاقة الملف",
+          "description": "بطاقة مصغّرة بأيقونة ملوّنة حسب الفئة أو معاينة صورة حقيقية.",
+          "variants": {
+            "grid": {
+              "title": "شبكة بطاقات",
+              "description": "أيقونة الفئة + الاسم + الحجم"
+            }
+          }
+        }
+      }
+    },
+    "dsMediaDemos": {
+      "facade": "الواجهة",
+      "lounge": "الصالة",
+      "kitchen": "المطبخ",
+      "pool": "المسبح",
+      "villaFrontFacade": "واجهة الفيلا الأمامية",
+      "mainLounge": "صالة المعيشة الرئيسية",
+      "equippedKitchen": "المطبخ المجهّز",
+      "outdoorPool": "المسبح الخارجي",
+      "villaImages": "صور الفيلا",
+      "clickStackToOpen": "اضغط المكدّس لفتح المعرض الكامل",
+      "property4Images": "عقار بأربع صور",
+      "fourImagesPlusVideo": "4 صور + فيديو",
+      "property2Images": "عقار بصورتين",
+      "twoImages": "صورتان",
+      "clickImageToZoom": "اضغط أي صورة — تكبير وتنقّل وسحب",
+      "openImageEditor": "فتح محرّر الصورة",
+      "lastSavedCaption": "آخر تعليق محفوظ:",
+      "drawCommentsArrows": "رسم وتعليقات وأسهم وتراجع/إعادة",
+      "villaFacade": "واجهة الفيلا",
+      "imageZoomDrag": "صورة (تكبير/سحب)",
+      "documentRichFallback": "مستند (بديل غنيّ)",
+      "unifiedFullscreenViewer": "عارض ملء الشاشة موحّد: صورة/فيديو/صوت + حالات تحميل وخطأ؛ تظهر المستندات ببديل لا بملف PDF مضمَّن",
+      "image34MB": "صورة · 3.4 MB",
+      "salesContractPdf": "عقد-البيع.pdf",
+      "pdf15MB": "PDF · 1.5 MB"
+    },
+    "dsMedia": {
+      "description": "مكوّنات الصور القابلة لإعادة الاستخدام: مكدّس معاينة، معرض تكبير/تنقّل، ومحرّر رسم وتعليقات.",
+      "compositeDescription": "مكدّس صور عقار يفتح معرض ImageLightbox الكامل",
+      "components": {
+        "mediaStack": {
+          "title": "مكدّس الوسائط",
+          "description": "معاينة مكدّسة لأول صورتين مع شارة +N ومؤشّر فيديو — نمط بطاقات العقارات.",
+          "variants": {
+            "differentCounts": {
+              "title": "بعدد صور مختلف",
+              "description": "images[] + hasVideo + onOpen"
+            }
+          }
+        },
+        "imageLightbox": {
+          "title": "معرض التكبير",
+          "description": "معرض ملء الشاشة بتكبير وسحب وتنقّل بين الصور مع تعليق لكل صورة.",
+          "variants": {
+            "gridOpensGallery": {
+              "title": "شبكة تفتح المعرض",
+              "description": "images[] + index + open + onIndexChange"
+            }
+          }
+        },
+        "imageEditor": {
+          "title": "محرّر الصورة",
+          "description": "محرّر رسم وتعليق على الصور — أقلام وأسهم ومستطيلات ونص وتراجع/إعادة.",
+          "variants": {
+            "openEditor": {
+              "title": "فتح المحرّر",
+              "description": "open + src + onSave(result) — يعيد dataUrl + caption"
+            }
+          }
+        },
+        "mediaViewer": {
+          "title": "عارض الوسائط",
+          "description": "عارض ملء الشاشة موحّد لملف واحد: صورة (تكبير/سحب)، فيديو، صوت — مع حالات تحميل/خطأ، وبديل غنيّ للمستندات والملفات بلا مصدر (بلا PDF مضمَّن).",
+          "variants": {
+            "multipleTypes": {
+              "title": "أنواع متعدّدة",
+              "description": "open + type + src + fileName + fallback + onEdit/onDownload"
+            }
+          }
+        }
+      }
+    },
+    "dsSurfacesDemos": {
+      "duplexVillaYasmine": "فيلا دوبلكس — حي الياسمين",
+      "residentialRiyadhForSale": "عقار سكني · الرياض · معروض للبيع",
+      "active": "نشط",
+      "overview": "نظرة عامة",
+      "specifications": "المواصفات",
+      "documents": "المستندات",
+      "villaDescription": "فيلا حديثة بمساحة 420 م²، خمس غرف، تشطيب فاخر وموقع مميز قرب الخدمات.",
+      "villaSpecs": "المساحة: 420 م² · الغرف: 5 · دورات المياه: 4 · الأدوار: 2.",
+      "villaDocs": "صك ملكية · رخصة بناء · مخطط معتمد.",
+      "askingPrice": "السعر المطلوب",
+      "price185": "1,850,000 ر.س",
+      "viewDetails": "عرض التفاصيل",
+      "edit": "تعديل",
+      "cardTitle": "عنوان البطاقة",
+      "briefSecondaryDescription": "وصف ثانوي موجز للبطاقة.",
+      "cardContentText": "محتوى البطاقة — نصوص أو حقول أو أي عناصر.",
+      "withActionAndFooter": "مع إجراء وتذييل",
+      "buttonInCorner": "زر في الزاوية وأزرار أسفل.",
+      "add": "إضافة",
+      "cardActionAutoCorner": "CardAction يوضع في الزاوية تلقائيًا.",
+      "action": "إجراء",
+      "revenue": "الإيرادات",
+      "currentQuarter": "الربع الحالي",
+      "revenueAmount": "4,250,000 ر.س",
+      "comparedToPrevious": "+12.4% مقارنة بالسابق",
+      "firstSection": "القسم الأول",
+      "contentBeforeHorizontal": "محتوى قبل الفاصل الأفقي.",
+      "secondSection": "القسم الثاني",
+      "contentAfterHorizontal": "محتوى بعد الفاصل الأفقي.",
+      "view": "عرض",
+      "delete": "حذف",
+      "all": "الكل",
+      "archived": "مؤرشف",
+      "viewAllItems": "عرض كل العناصر.",
+      "activeItemsOnly": "العناصر النشطة فقط.",
+      "archivedItems": "العناصر المؤرشفة.",
+      "details": "التفاصيل",
+      "activity": "النشاط",
+      "settings": "الإعدادات",
+      "underlineStyle": "نمط الخط السفلي — للتبويبات داخل البطاقات.",
+      "activityLog": "سجل النشاط.",
+      "itemSettings": "إعدادات العنصر.",
+      "realEstate": "العقارات",
+      "manageRealEstateRecords": "إدارة سجل العقارات وقوائم العرض والمواقع.",
+      "addRealEstate": "إضافة عقار",
+      "financialCenter": "المركز المالي",
+      "unifiedFinancialOverview": "نظرة موحّدة على كل العمليات المالية."
+    },
+    "dsSurfaces": {
+      "description": "الأسطح والحاويات التي تحتضن المحتوى: بطاقات، فواصل، تبويبات، وترويسة صفحة موحّدة.",
+      "compositeDescription": "بطاقة تفاصيل عقار كاملة: Card + Tabs + Separator + تذييل بأزرار",
+      "components": {
+        "card": {
+          "title": "البطاقة",
+          "description": "الحاوية الأساسية — ترويسة ووصف وإجراء ومحتوى وتذييل، بنمطين default و spark البارز.",
+          "variants": {
+            "basicAndAction": {
+              "title": "أساسي وبإجراء",
+              "description": "CardHeader/Title/Description/Content/Action/Footer"
+            },
+            "spark": {
+              "title": "نمط spark البارز",
+              "description": "variant=\"spark\" — شريط علوي وتوهّج زاوية"
+            }
+          }
+        },
+        "separator": {
+          "title": "الفاصل",
+          "description": "خط فصل أفقي أو رأسي بين المجموعات والإجراءات.",
+          "variants": {
+            "horizontalVertical": {
+              "title": "أفقي ورأسي",
+              "description": "orientation: horizontal (افتراضي) · vertical"
+            }
+          }
+        },
+        "tabs": {
+          "title": "التبويبات",
+          "description": "تبديل بين ألواح المحتوى — نمط ممتلئ default ونمط خط سفلي line.",
+          "variants": {
+            "filled": {
+              "title": "ممتلئ",
+              "description": "TabsList variant الافتراضي"
+            },
+            "line": {
+              "title": "خط سفلي",
+              "description": "TabsList variant=\"line\""
+            }
+          }
+        },
+        "pageHeader": {
+          "title": "ترويسة الصفحة",
+          "description": "الترويسة الموحّدة أعلى كل صفحة — أيقونة وعنوان ووصف وأزرار إجراءات.",
+          "variants": {
+            "withActions": {
+              "title": "مع إجراءات",
+              "description": "icon + title + description + actions"
+            },
+            "withoutActions": {
+              "title": "بلا إجراءات",
+              "description": "الحد الأدنى — أيقونة وعنوان ووصف"
+            }
+          }
+        }
+      }
+    },
+    "dsOverlaysDemos": {
+      "openDialog": "فتح حوار",
+      "confirmPublish": "تأكيد النشر",
+      "publishDescription": "سيظهر العقار في نتائج البحث العامة فور التأكيد.",
+      "cancel": "إلغاء",
+      "confirmPublishButton": "تأكيد النشر",
+      "popover": "منبثقة",
+      "quickShortcut": "اختصار سريع",
+      "miniContentNextToTrigger": "محتوى مصغّر بجوار الزناد.",
+      "hoverCard": "بطاقة تحويم",
+      "khalidAlmutairi": "خالد المطيري",
+      "certifiedBrokerRiyadh": "وسيط معتمد · الرياض",
+      "deleteProperty": "حذف العقار",
+      "cannotBeUndone": "هذا الإجراء لا يمكن التراجع عنه. سيُحذف العقار وكل بياناته نهائيًا.",
+      "permanentDelete": "حذف نهائي",
+      "openBottomPanel": "فتح اللوحة السفلية",
+      "filterResults": "تصفية النتائج",
+      "slidingBottomPanel": "لوحة سفلية منزلقة — مناسبة للجوّال والخرائط.",
+      "residential": "سكني",
+      "commercial": "تجاري",
+      "lands": "أراضٍ",
+      "industrial": "صناعي",
+      "apply": "تطبيق",
+      "close": "إغلاق",
+      "quickActions": "إجراءات سريعة",
+      "propertyActions": "إجراءات العقار",
+      "createContract": "إنشاء عقد",
+      "issueInvoice": "إصدار فاتورة",
+      "assignToBroker": "إسناد لوسيط",
+      "certifiedRealEstateBroker": "وسيط عقاري معتمد · الرياض",
+      "deals": "صفقة",
+      "rating": "تقييم",
+      "top": "أعلى",
+      "right": "يمين",
+      "bottom": "أسفل",
+      "left": "يسار",
+      "tooltipFrom": "تلميح من جهة",
+      "searchPageOrAction": "ابحث عن صفحة أو إجراء…",
+      "noResults": "لا نتائج.",
+      "navigation": "التنقّل",
+      "realEstate": "العقارات",
+      "clients": "العملاء",
+      "projects": "المشاريع",
+      "actions": "إجراءات",
+      "advancedSearch": "بحث متقدّم",
+      "newContract": "عقد جديد"
+    },
+    "dsOverlays": {
+      "description": "العناصر الطافية فوق الصفحة: حوارات، لوحات سفلية، قوائم منبثقة، بطاقات تحويم، ولوحة أوامر.",
+      "compositeDescription": "شريط طبقات: حوار تأكيد + قائمة منبثقة + بطاقة تحويم لملف وسيط",
+      "components": {
+        "dialog": {
+          "title": "الحوار",
+          "description": "نافذة مركزية معيارية — تأكيدات وتفاصيل. أساس CrudFormDialog.",
+          "variants": {
+            "confirmAction": {
+              "title": "تأكيد إجراء",
+              "description": "Trigger + Content + Header + Footer + Close"
+            }
+          }
+        },
+        "drawer": {
+          "title": "اللوحة السفلية",
+          "description": "لوحة منزلقة من الأسفل — مثالية للجوّال وطبقات الخرائط.",
+          "variants": {
+            "filterPanel": {
+              "title": "لوحة تصفية",
+              "description": "Trigger + Content + Header + Footer"
+            }
+          }
+        },
+        "popover": {
+          "title": "القائمة المنبثقة",
+          "description": "محتوى مصغّر يظهر بجوار الزناد — إجراءات سريعة ومنتقيات.",
+          "variants": {
+            "quickActions": {
+              "title": "إجراءات سريعة",
+              "description": "Trigger + Content"
+            }
+          }
+        },
+        "hoverCard": {
+          "title": "بطاقة التحويم",
+          "description": "معاينة عند المرور — ملفات المستخدمين والعقارات دون نقر.",
+          "variants": {
+            "brokerProfile": {
+              "title": "ملف وسيط",
+              "description": "Trigger + Content — يظهر عند التحويم"
+            }
+          }
+        },
+        "tooltip": {
+          "title": "التلميح",
+          "description": "تلميح نصّي مختصر عند التحويم — لأزرار الأيقونات وعناصر التحكم المكثّفة.",
+          "variants": {
+            "fourDirections": {
+              "title": "الجهات الأربع",
+              "description": "TooltipContent side: top · right · bottom · left"
+            }
+          }
+        },
+        "command": {
+          "title": "لوحة الأوامر",
+          "description": "قائمة بحث بمجموعات — لوحة الأوامر والبحث الشامل (⌘K).",
+          "variants": {
+            "groupedSearch": {
+              "title": "بحث بمجموعات",
+              "description": "Input + List + Group + Item + Empty"
+            }
+          }
+        }
+      }
+    },
+    "dsFeedbackDemos": {
+      "contractSavedSuccessfully": "تم حفظ العقد بنجاح",
+      "copySentForSignature": "أُرسلت نسخة للمستأجر للتوقيع الإلكتروني.",
+      "active": "نشط",
+      "underReview": "قيد المراجعة",
+      "expired": "منتهٍ",
+      "new": "جديد",
+      "draft": "مسودة",
+      "salesTeam": "فريق المبيعات — 8 أعضاء",
+      "default": "افتراضي",
+      "secondary": "ثانوي",
+      "selected": "محدّد",
+      "ghost": "شبح",
+      "destructive": "خطأ",
+      "completed": "مكتمل",
+      "warning": "تحذير",
+      "info": "معلومة",
+      "special": "مميّز",
+      "verified": "موثّق",
+      "expiringSoon": "ينتهي قريبًا",
+      "tag": "وسم",
+      "neutral": "محايد",
+      "planned": "مخطّط",
+      "canEditBeforeSending": "يمكنك تعديل العقد قبل إرساله للتوقيع.",
+      "cannotBeUndoneAfterSave": "هذا الإجراء لا يمكن التراجع عنه بعد الحفظ.",
+      "changesSavedSuccessfully": "تم حفظ التغييرات بنجاح",
+      "failedToSaveData": "تعذّر حفظ البيانات",
+      "youHave3ContractsExpiring": "لديك 3 عقود تنتهي هذا الأسبوع",
+      "offerSent": "تم إرسال العرض",
+      "clientWillReceiveNotification": "سيصل العميل إشعار خلال دقائق.",
+      "undo": "تراجع",
+      "withAction": "مع إجراء",
+      "loading": "جارٍ التحميل…"
+    },
+    "dsFeedback": {
+      "description": "عناصر التغذية الراجعة: شارات دلالية وحالة، تنبيهات، إشعارات Toast، صور رمزية، وهياكل تحميل.",
+      "compositeDescription": "بطاقة إشعار حالة: تنبيه نجاح + شارات حالة + مجموعة صور رمزية",
+      "components": {
+        "badge": {
+          "title": "الشارة",
+          "description": "وسم مضغوط بأنماط قياسية ودلالية — يستبدل شارات الحالة المكتوبة يدويًا.",
+          "variants": {
+            "basicStyles": {
+              "title": "الأنماط الأساسية",
+              "description": "default · secondary · outline · ghost · destructive"
+            },
+            "semanticStyles": {
+              "title": "الأنماط الدلالية",
+              "description": "success · warning · info · teal"
+            },
+            "withIcon": {
+              "title": "مع أيقونة",
+              "description": "className=\"gap-1\" + أيقونة size-3"
+            }
+          }
+        },
+        "statusBadge": {
+          "title": "شارة الحالة",
+          "description": "شارة الحالة المعتمدة في التقارير والجداول — سبع نغمات دلالية داكنة/فاتحة.",
+          "variants": {
+            "sevenTones": {
+              "title": "النغمات السبع",
+              "description": "tone: success · info · warning · destructive · secondary · outline"
+            }
+          }
+        },
+        "alert": {
+          "title": "التنبيه",
+          "description": "رسالة بارزة بعنوان ووصف وأيقونة — للمعلومات والتحذيرات داخل الصفحات.",
+          "variants": {
+            "infoAndWarning": {
+              "title": "معلومة وتحذير",
+              "description": "variant: default · destructive"
+            }
+          }
+        },
+        "toast": {
+          "title": "الإشعارات",
+          "description": "إشعارات عابرة — نجاح وخطأ ومعلومة، مع وصف وإجراء اختياري. اضغط لتجربتها.",
+          "variants": {
+            "fourTypes": {
+              "title": "الأنواع الأربعة",
+              "description": "toast.success · error · info · مع action"
+            }
+          }
+        },
+        "avatar": {
+          "title": "الصورة الرمزية",
+          "description": "صورة أو أحرف أولى بثلاثة أحجام، مع شارة حالة ومجموعات متراكبة.",
+          "variants": {
+            "sizes": {
+              "title": "الأحجام",
+              "description": "size: sm · default · lg + أيقونة احتياطية"
+            },
+            "withStatusBadge": {
+              "title": "مع شارة حالة",
+              "description": "AvatarBadge — نقطة اتصال أو أيقونة"
+            },
+            "overlappingGroup": {
+              "title": "مجموعة متراكبة",
+              "description": "AvatarGroup + AvatarGroupCount"
+            }
+          }
+        },
+        "skeleton": {
+          "title": "هيكل التحميل",
+          "description": "عناصر نائبة نابضة أثناء جلب البيانات — بطاقات وقوائم.",
+          "variants": {
+            "cardSkeleton": {
+              "title": "هيكل بطاقة",
+              "description": "أشكال Skeleton مركّبة"
+            },
+            "listSkeleton": {
+              "title": "هيكل قائمة",
+              "description": "صفوف متكررة + مؤشر تحميل"
+            }
+          }
+        }
+      }
+    }
+  },
+  "nav.items": {
+    "designSystem": "نظام التصميم",
+    "designSystemOverview": "نظرة عامة",
+    "dsButtons": "الأزرار والإجراءات",
+    "dsTextFields": "حقول النصوص",
+    "dsNumericFields": "الحقول الرقمية",
+    "dsIdentityFields": "حقول الهوية",
+    "dsChoiceFields": "حقول الاختيار",
+    "dsDateMedia": "التاريخ والوسائط",
+    "dsFormLayout": "تخطيط النماذج",
+    "dsCards": "البطاقات والمؤشرات",
+    "dsTables": "الجداول",
+    "dsCharts": "الرسوم البيانية",
+    "dsDetailView": "عرض التفاصيل",
+    "dsMedia": "الوسائط",
+    "dsFileManager": "مستكشف الملفات",
+    "dsMaps": "الخرائط",
+    "dsSurfaces": "الأسطح والحاويات",
+    "dsOverlays": "الطبقات والقوائم",
+    "dsFeedback": "الإشعارات والتنبيهات"
+  }
+}

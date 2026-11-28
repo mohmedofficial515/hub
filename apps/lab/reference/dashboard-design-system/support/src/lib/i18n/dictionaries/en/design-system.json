@@ -1,0 +1,39 @@
+{
+  "designSystem": {
+    "page": {
+      "title": "Design System",
+      "description": "The live reference for platform components — organised categories, with a dedicated showcase page for every component and all its shapes.",
+      "stats": {
+        "categories": "categories",
+        "components": "components",
+        "variants": "shapes & designs"
+      },
+      "browse": "Browse category"
+    },
+    "catalog": {
+      "overview": "Overview",
+      "composite": "Composite example",
+      "compositeHint": "The category components working together in one scene",
+      "components": "Category components",
+      "componentsHint": "Each component opens a dedicated showcase page with all its shapes",
+      "variants": "{n} shapes",
+      "openPage": "Open showcase page",
+      "prev": "Previous component",
+      "next": "Next component",
+      "importAs": "Imported as",
+      "meta": {
+        "copy": "Copy component metadata",
+        "copied": "Metadata copied",
+        "component": "Component",
+        "category": "Category",
+        "slug": "Slug",
+        "variant": "Shape",
+        "variantsCount": "Shapes count",
+        "importPath": "Import",
+        "route": "Catalog page",
+        "description": "Description",
+        "variantsList": "Available shapes"
+      }
+    }
+  }
+}

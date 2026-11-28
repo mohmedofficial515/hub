@@ -1,0 +1,2385 @@
+{
+  "common": {
+    "dsButtonsDemos": {
+      "composite": {
+        "addProperty": "Add property",
+        "exportCsv": "Export CSV",
+        "advancedFilter": "Advanced filter",
+        "copyLink": "Copy link",
+        "more": "More",
+        "additionalActions": "Additional actions",
+        "preview": "Preview",
+        "edit": "Edit",
+        "delete": "Delete",
+        "permanentDelete": "Permanent delete"
+      },
+      "variants": {
+        "default": "Default",
+        "secondary": "Secondary",
+        "outline": "Outline",
+        "ghost": "Ghost",
+        "link": "Link",
+        "destructive": "Destructive"
+      },
+      "sizes": {
+        "xs": "Extra small",
+        "sm": "Small",
+        "default": "Default",
+        "lg": "Large"
+      },
+      "icons": {
+        "addClient": "Add client",
+        "exportReport": "Export report",
+        "sendOffer": "Send offer",
+        "saving": "Saving...",
+        "disabled": "Disabled"
+      },
+      "block": {
+        "publishAd": "Publish ad now",
+        "saveDraft": "Save as draft"
+      },
+      "iconButtons": {
+        "copy": "Copy",
+        "edit": "Edit",
+        "preview": "Preview",
+        "download": "Download",
+        "add": "Add",
+        "filter": "Filter",
+        "more": "More",
+        "delete": "Delete"
+      },
+      "creative": {
+        "brandGradient": "Brand gradient",
+        "purpleGradient": "Purple gradient",
+        "orangeGradient": "Orange gradient",
+        "greenGlow": "Green glow",
+        "softTransparent": "Soft transparent",
+        "fillOnHover": "Fill on hover",
+        "openReport": "Open report",
+        "launchCampaign": "Launch campaign",
+        "elevatedPill": "Elevated pill",
+        "movingShine": "Moving shine"
+      },
+      "rowActions": {
+        "label": "Row actions",
+        "villaName": "Villa — Al Yasmeen district",
+        "viewDetails": "View details",
+        "edit": "Edit",
+        "copyLink": "Copy link",
+        "delete": "Delete"
+      },
+      "splitButton": {
+        "saveContract": "Save contract",
+        "saveOptions": "Save options",
+        "saveAndClose": "Save and close",
+        "saveAsDraft": "Save as draft",
+        "saveAndSend": "Save and send for signature"
+      }
+    },
+    "dsButtons": {
+      "description": "A single button with multiple styles, sizes, and creative shapes, along with dropdown action menus.",
+      "compositeDescription": "A real page actions bar: primary + outline + icons + dropdown menu",
+      "components": {
+        "button": {
+          "title": "Button",
+          "description": "A single component — six styles, four sizes, loading and disabled states, all via props.",
+          "variants": {
+            "sixStyles": {
+              "title": "Six styles",
+              "description": "variant: default · secondary · outline · ghost · link · destructive"
+            },
+            "sizes": {
+              "title": "Sizes",
+              "description": "size: xs · sm · default · lg"
+            },
+            "iconsStates": {
+              "title": "With icons and states",
+              "description": "Prefix or suffix icon + loading state + disabled"
+            },
+            "fullWidth": {
+              "title": "Full width",
+              "description": "className=\"w-full\" — Form and sheet buttons"
+            }
+          }
+        },
+        "iconButton": {
+          "title": "Icon button",
+          "description": "The same button in square sizes for icons — the backbone of toolbars and table actions.",
+          "variants": {
+            "fourSizes": {
+              "title": "Four sizes",
+              "description": "icon-xs · icon-sm · icon · icon-lg"
+            },
+            "styles": {
+              "title": "Styles",
+              "description": "Same variants as the text button"
+            },
+            "tooltip": {
+              "title": "With Tooltip",
+              "description": "An icon button without text always needs a tooltip"
+            }
+          }
+        },
+        "creative": {
+          "title": "Creative shapes",
+          "description": "The same Button component — gradients, glow, and motion all via className only, no new component.",
+          "variants": {
+            "gradients": {
+              "title": "Color gradients",
+              "description": "bg-gradient-to-l + colored glowing shadow on hover"
+            },
+            "glow": {
+              "title": "Glow and transparency",
+              "description": "Colored shadows, soft styles, and fill on hover"
+            },
+            "motion": {
+              "title": "Motion effects",
+              "description": "Moving icons, lift on hover, shine traversing the button"
+            }
+          }
+        },
+        "dropdownMenu": {
+          "title": "Action menu",
+          "description": "Dropdown menu for actions — the row actions pattern in all project tables.",
+          "variants": {
+            "rowActions": {
+              "title": "Row actions menu",
+              "description": "Header + actions + separator + destructive action"
+            },
+            "splitButton": {
+              "title": "Split button",
+              "description": "Primary action + arrow opening additional options"
+            }
+          }
+        }
+      }
+    },
+    "dsTextFieldsDemos": {
+      "composite": {
+        "defaultName": "Khalid Al-Mutairi",
+        "nameLabel": "Client Name",
+        "phoneLabel": "Mobile Number",
+        "emailLabel": "Email Address",
+        "emailPlaceholder": "name@dashboard.com",
+        "passwordLabel": "Password",
+        "notesLabel": "Additional Notes",
+        "notesPlaceholder": "Request details or client preferences…"
+      },
+      "textField": {
+        "basicTitle": "Duplex Villa — Al Yasmeen District",
+        "adTitleLabel": "Ad Title",
+        "adTitlePlaceholder": "Example: Villa in Al Yasmeen District",
+        "districtLabel": "District",
+        "districtPlaceholder": "District Name",
+        "districtDescription": "Appears on the property card and search results.",
+        "searchLabel": "Search",
+        "searchPlaceholder": "Search for a property…",
+        "readonlyDefault": "REF-2026-0114",
+        "disabledDefault": "Disabled value",
+        "refLabel": "Reference Number",
+        "refDescription": "Read-only — Generated automatically.",
+        "disabledLabel": "Disabled Field"
+      },
+      "textarea": {
+        "descLabel": "Property Description",
+        "descPlaceholder": "Write a detailed description…",
+        "summaryDefault": "Modern villa with luxury finishing in a prime location near services.",
+        "summaryLabel": "Marketing Summary"
+      },
+      "password": {
+        "newPasswordLabel": "New Password"
+      },
+      "phone": {
+        "ownerPhoneDefault": "0551234567",
+        "ownerPhoneLabel": "Owner Mobile",
+        "agentPhoneLabel": "Broker Mobile",
+        "agentPhoneDescription": "Optional — For direct communication."
+      }
+    },
+    "dsTextFields": {
+      "description": "Common text input fields: text, email, search, textarea, password, and Saudi mobile.",
+      "compositeDescription": "Client contact form: All four fields working together inside one AppForm",
+      "components": {
+        "textField": {
+          "title": "Text Field",
+          "description": "The basic text field — label, error message, and auto aria-binding, with HTML prefixes and types.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "required + description — Label and helper text via props"
+            },
+            "prefix": {
+              "title": "With Icon Prefix",
+              "description": "prefix + type=email/search — Email flips to LTR automatically"
+            },
+            "states": {
+              "title": "Read-only & Disabled States",
+              "description": "readOnly · disabled"
+            }
+          }
+        },
+        "textareaField": {
+          "title": "Textarea Field",
+          "description": "Multi-line text with optional character counter and maximum length.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "rows to control height"
+            },
+            "counter": {
+              "title": "With Character Counter",
+              "description": "maxLength + showCounter"
+            }
+          }
+        },
+        "passwordField": {
+          "title": "Password Field",
+          "description": "Built-in show/hide, and optional strength indicator with live rules.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Built-in show/hide button"
+            },
+            "strength": {
+              "title": "With Strength Indicator",
+              "description": "showStrength — Type to see indicator and rules"
+            }
+          }
+        },
+        "phoneField": {
+          "title": "Saudi Mobile Field",
+          "description": "Accepts numbers only, limited to 10 digits starting with 05 — Ready Saudi mask.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Try typing letters — Rejected automatically"
+            },
+            "filled": {
+              "title": "Required & Optional",
+              "description": "required + description"
+            }
+          }
+        }
+      }
+    },
+    "dsNumericFieldsDemos": {
+      "composite": {
+        "priceLabel": "Property Price",
+        "areaLabel": "Area",
+        "commissionLabel": "Commission Rate",
+        "roomsLabel": "Number of Rooms",
+        "budgetRangeLabel": "Budget Range",
+        "maxBudgetLabel": "Maximum Filter Budget"
+      },
+      "currency": {
+        "priceLabel": "Property Price",
+        "annualRentLabel": "Annual Rent",
+        "depositLabel": "Security Deposit",
+        "depositDescription": "Optional — Refundable at the end of the contract."
+      },
+      "number": {
+        "floorsLabel": "Number of Floors",
+        "unitsLabel": "Number of Units"
+      },
+      "unit": {
+        "areaLabel": "Area",
+        "durationLabel": "Contract Duration",
+        "ageLabel": "Property Age"
+      },
+      "counter": {
+        "roomsLabel": "Number of Rooms",
+        "bathsLabel": "Bathrooms"
+      },
+      "slider": {
+        "commissionLabel": "Commission Rate",
+        "maxPriceLabel": "Maximum Price"
+      },
+      "range": {
+        "budgetRangeLabel": "Budget Range",
+        "areaRangeLabel": "Area Range (m²)"
+      },
+      "percent": {
+        "commissionLabel": "Commission Rate",
+        "discountLabel": "Discount Rate",
+        "discountDescription": "Applied to the total invoice."
+      }
+    },
+    "dsNumericFields": {
+      "description": "Currency, units, percentages, counters, and sliders — thousands separators, Latin numbers, and automatic SAR icon.",
+      "compositeDescription": "Complete property pricing panel: Currency + Area + Commission + Counter + Range + Slider",
+      "components": {
+        "currencyField": {
+          "title": "Currency Field",
+          "description": "Thousands separators are added instantly and the SAR icon is automatically appended — enforcing the SarIcon rule automatically.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Type a number — separators and SAR automatically"
+            },
+            "pair": {
+              "title": "Pair in a Row",
+              "description": "Rent + deposit inside FormRow"
+            }
+          }
+        },
+        "numberField": {
+          "title": "Number Field",
+          "description": "type=text + inputMode=numeric intentionally — prevents value change with mouse wheel.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Floors and units — integers"
+            }
+          }
+        },
+        "unitField": {
+          "title": "Unit Field",
+          "description": "Number with ready unit suffix: m² · day · month · year · % — with optional thousands separator.",
+          "variants": {
+            "variants": {
+              "title": "m², Months, and Years",
+              "description": "UNIT_SQM · UNIT_MONTHS · UNIT_YEARS"
+            }
+          }
+        },
+        "counterField": {
+          "title": "Counter",
+          "description": "Increment and decrement with minimum and maximum limits — rooms, bathrooms, and parking.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "min/max disable buttons at limits"
+            }
+          }
+        },
+        "sliderField": {
+          "title": "Slider",
+          "description": "Single value on a range — based on ui/slider with value suffix and visible bounds.",
+          "variants": {
+            "percent": {
+              "title": "Percentage",
+              "description": "valueSuffix=\"%\" + showBounds"
+            },
+            "price": {
+              "title": "Wide Price Range",
+              "description": "step=50,000 up to ten million"
+            }
+          }
+        },
+        "rangeField": {
+          "title": "Range Field",
+          "description": "From/to in two linked fields — budget and area patterns in filters.",
+          "variants": {
+            "currency": {
+              "title": "Currency Range",
+              "description": "variant=\"currency\" — SAR automatically"
+            },
+            "number": {
+              "title": "Number Range",
+              "description": "Default — areas and numbers"
+            }
+          }
+        },
+        "percentField": {
+          "title": "Percent Field",
+          "description": "Number with % suffix — commissions and discounts, limits enforced via zod.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Commission and discount in one row"
+            }
+          }
+        }
+      }
+    },
+    "dsIdentityFieldsDemos": {
+      "composite": {
+        "ownerIdLabel": "Owner ID",
+        "crLabel": "Commercial Register",
+        "vatLabel": "VAT Number",
+        "deedLabel": "Title Deed Number",
+        "ibanLabel": "Commission Transfer IBAN"
+      },
+      "nationalId": {
+        "label": "ID / Iqama Number",
+        "description": "10 digits starting with 1 (Citizen) or 2 (Resident)."
+      },
+      "crNumber": {
+        "label": "Commercial Register",
+        "description": "10 digits — Try typing letters."
+      },
+      "vatNumber": {
+        "label": "VAT Number",
+        "description": "15 digits starting and ending with 3 — ZATCA compliant."
+      },
+      "iban": {
+        "label": "Transfer IBAN",
+        "description": "Paste IBAN with spaces and lowercase letters — Normalized, formatted in groups of 4, and stored compressed."
+      },
+      "deedNumber": {
+        "label": "Title Deed Number"
+      }
+    },
+    "dsIdentityFields": {
+      "description": "Official Saudi input masks — ID, Commercial Register, VAT Number, IBAN, and Title Deed, with ready-to-use validation patterns.",
+      "compositeDescription": "Entity verification form: All five fields with their masks inside a single form",
+      "components": {
+        "nationalIdField": {
+          "title": "ID Number",
+          "description": "ID/Iqama mask — SAUDI_ID_PATTERN exported for use in zod schemas.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Accepts only numbers, limited to 10 digits"
+            }
+          }
+        },
+        "crNumberField": {
+          "title": "Commercial Register",
+          "description": "Entity register mask — CR_NUMBER_PATTERN ready for validation.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "10 digits"
+            }
+          }
+        },
+        "vatNumberField": {
+          "title": "VAT Number",
+          "description": "ZATCA compliant VAT number mask — VAT_NUMBER_PATTERN.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "15 digits starting and ending with 3"
+            }
+          }
+        },
+        "ibanField": {
+          "title": "Saudi IBAN",
+          "description": "Smart paste, auto-normalization, and displayed in groups of 4 — SAUDI_IBAN_PATTERN.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "SA + 22 digits"
+            }
+          }
+        },
+        "deedNumberField": {
+          "title": "Deed Number",
+          "description": "Real estate title deed mask used in advertising and verification forms.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Numbers only"
+            }
+          }
+        }
+      }
+    },
+    "dsChoiceFieldsDemos": {
+      "composite": {
+        "requestTypeLabel": "Request Type",
+        "propertyTypeLabel": "Property Type",
+        "cityLabel": "City",
+        "featuresLabel": "Features",
+        "servicesLabel": "Required Services",
+        "publishedLabel": "Enable Alerts",
+        "publishedDescription": "Instant notification when a matching property is available."
+      },
+      "select": {
+        "statusLabel": "Listing Status",
+        "cycleLabel": "Payment Cycle",
+        "cyclePlaceholder": "Select cycle…"
+      },
+      "combobox": {
+        "cityLabel": "City",
+        "featuresLabel": "Property Features",
+        "featuresPlaceholder": "Select features…"
+      },
+      "radioCard": {
+        "propertyTypeLabel": "Property Type",
+        "paymentLabel": "Payment Method",
+        "ageLabel": "Property Age",
+        "furnishedLabel": "Is the property furnished?"
+      },
+      "radio": {
+        "requestTypeLabel": "Request Type",
+        "fundingLabel": "Funding Method",
+        "ageLabel": "Property Age",
+        "propertyKindLabel": "Property Type"
+      },
+      "checkbox": {
+        "termsLabel": "I agree to the publishing terms",
+        "termsDescription": "Includes commission policy and broker rights.",
+        "marketingLabel": "Receive marketing offers",
+        "amenitiesLabel": "Additional Amenities",
+        "servicesLabel": "Available Services",
+        "featuresLabel": "Property Features"
+      },
+      "switch": {
+        "publishedLabel": "Publish Listing",
+        "publishedDescription": "The property will appear in public search results immediately after saving.",
+        "featuredLabel": "Featured Listing",
+        "featuredDescription": "Tops search results and appears on the homepage."
+      },
+      "tags": {
+        "tagsLabel": "Search Tags",
+        "tagsDescription": "Type then Enter or comma — Backspace on empty field deletes the last tag."
+      },
+      "yesNo": {
+        "hasMortgageLabel": "Is there a mortgage on the property?",
+        "negotiableLabel": "Is the price negotiable?",
+        "yesLabel": "Yes",
+        "noLabel": "No"
+      },
+      "hierarchical": {
+        "propertyKindLabel": "Property Classification",
+        "assigneeLabel": "Assign to Employee",
+        "assigneeSearchableDescription": "Type to search across all departments — collapses the hierarchy and shows flat results.",
+        "propertyKindLoadingDescription": "Loading state while fetching data from the API."
+      },
+      "options": {
+        "cities": {
+          "riyadh": "Riyadh",
+          "jeddah": "Jeddah",
+          "dammam": "Dammam",
+          "makkah": "Makkah",
+          "madinah": "Madinah",
+          "abha": "Abha"
+        },
+        "statuses": {
+          "active": "Active",
+          "draft": "Draft",
+          "archived": "Archived"
+        },
+        "features": {
+          "pool": "Pool",
+          "elevator": "Elevator",
+          "garage": "Private Parking",
+          "garden": "Garden",
+          "smart": "Smart System",
+          "furnished": "Furnished",
+          "maid": "Maid Room",
+          "driver": "Driver Room",
+          "solar": "Solar Energy",
+          "gym": "Gym"
+        },
+        "propertyTypes": {
+          "villa": "Villa",
+          "apartment": "Apartment",
+          "land": "Land",
+          "shop": "Shop",
+          "warehouse": "Warehouse",
+          "office": "Office"
+        },
+        "requestTypes": {
+          "buy": "Buy",
+          "buyDescription": "Property ownership request",
+          "rent": "Rent",
+          "rentDescription": "Rental request",
+          "invest": "Invest"
+        },
+        "ages": {
+          "new": "New",
+          "1-5": "1–5 years",
+          "5-10": "5–10 years",
+          "10+": "More than 10"
+        },
+        "payments": {
+          "cash": "Cash",
+          "cashDescription": "Single payment upon signing",
+          "installments": "Installments",
+          "installmentsDescription": "Agreed monthly payments",
+          "financing": "Bank Financing",
+          "financingDescription": "Via an approved bank"
+        },
+        "services": {
+          "water": "Water",
+          "electricity": "Electricity",
+          "internet": "Optical Fiber",
+          "gas": "Central Gas"
+        },
+        "cycles": {
+          "monthly": "Monthly",
+          "quarterly": "Quarterly",
+          "yearly": "Yearly"
+        },
+        "funding": {
+          "bank": "Bank Financing",
+          "bankDescription": "Via an approved bank",
+          "installment": "Developer Installments",
+          "installmentDescription": "Direct installment plan with the developer"
+        },
+        "amenities": {
+          "parking": "Parking",
+          "parkingDescription": "Shaded",
+          "security": "Security",
+          "securityDescription": "Round the clock",
+          "gym": "Gym",
+          "gymDescription": "Fully equipped",
+          "playground": "Playground",
+          "playgroundDescription": "Safe area"
+        },
+        "hierarchyGroups": {
+          "residential": "Residential",
+          "commercial": "Commercial",
+          "industrial": "Industrial"
+        },
+        "hierarchyItems": {
+          "duplex": "Duplex",
+          "floor": "Floor",
+          "showroom": "Showroom",
+          "factory": "Factory"
+        },
+        "departmentGroups": {
+          "sales": "Sales",
+          "finance": "Finance",
+          "marketing": "Marketing",
+          "operations": "Operations",
+          "support": "Tech Support"
+        },
+        "employees": {
+          "u1": "Ahmed Alshammari",
+          "u2": "Sarah Alqahtani",
+          "u3": "Khalid Alotaibi",
+          "u4": "Noura Aldosari",
+          "u5": "Fahad Alharbi",
+          "u6": "Reem Almutairi",
+          "u7": "Abdullah Alghamdi",
+          "u8": "Mona Alzahrani",
+          "u9": "Majed Alsubaie",
+          "u10": "Lama Alrasheed",
+          "u11": "Tariq Albalawi",
+          "u12": "Hind Alanazi",
+          "u13": "Bader Alshehri",
+          "u14": "Yousef Aljuhani",
+          "u15": "Dana Alfaisal",
+          "u16": "Sultan Almalki",
+          "u17": "Omar Alahmadi",
+          "u18": "Jawaher Alnimer",
+          "u19": "Rakan Alkhaldi"
+        }
+      },
+      "tagsTags": {
+        "northFacade": "North Facade",
+        "nearSchools": "Near Schools"
+      }
+    },
+    "dsChoiceFields": {
+      "description": "All choice patterns: dropdowns, search, radio cards in 5 variants, option groups, tags, and switches.",
+      "compositeDescription": "Property request preferences form: tabs + tiles + search + pills + switch",
+      "components": {
+        "selectField": {
+          "title": "Select Field",
+          "description": "Basic selection from a short list — replaces 62 raw uses of Select.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Default value + placeholder"
+            }
+          }
+        },
+        "comboboxField": {
+          "title": "Combobox Field",
+          "description": "List with built-in search — for long lists, with multi-select using pills.",
+          "variants": {
+            "single": {
+              "title": "Single Selection",
+              "description": "Open and type to search"
+            },
+            "multiple": {
+              "title": "Multiple with Pills",
+              "description": "multiple — removable pill options"
+            }
+          }
+        },
+        "radioCardField": {
+          "title": "Radio Cards",
+          "description": "One component with five shapes: tile · card · tabs · yes-no · icon — all via variant.",
+          "variants": {
+            "tile": {
+              "title": "Tiles with Icons",
+              "description": "variant=\"tile\" + columns={4}"
+            },
+            "card": {
+              "title": "Cards with Description",
+              "description": "variant=\"card\" — for options that need explanation"
+            },
+            "tabs": {
+              "title": "Tabs",
+              "description": "variant=\"tabs\" — short options"
+            },
+            "yesNo": {
+              "title": "Yes / No",
+              "description": "variant=\"yes-no\" — ready binary question"
+            }
+          }
+        },
+        "radioField": {
+          "title": "Classic Radio",
+          "description": "Dynamic radio component with four shapes via one prop: default · card · pill · icon-card — all support keyboard and screen readers.",
+          "variants": {
+            "default": {
+              "title": "Classic — default",
+              "description": "Visible radio button + side label with icon and description"
+            },
+            "card": {
+              "title": "Card — card",
+              "description": "variant=\"card\" — full cards with built-in radio indicator, icon, and description"
+            },
+            "pill": {
+              "title": "Pill — pill",
+              "description": "variant=\"pill\" — compact horizontal pills for short options"
+            },
+            "iconCard": {
+              "title": "Icon Card — icon-card",
+              "description": "variant=\"icon-card\" — prominent icon grid, perfect for property classification"
+            }
+          }
+        },
+        "checkboxField": {
+          "title": "Checkboxes",
+          "description": "Single checkbox with consent, and groups in columns or pills with optional search.",
+          "variants": {
+            "basic": {
+              "title": "Single Checkbox",
+              "description": "Consents and preferences"
+            },
+            "columns": {
+              "title": "Group in Columns",
+              "description": "columns={2} + description for each option"
+            },
+            "pills": {
+              "title": "Pills",
+              "description": "variant=\"pills\""
+            },
+            "searchable": {
+              "title": "Pills with Search",
+              "description": "searchable — for long lists"
+            }
+          }
+        },
+        "chartCard": {
+          "title": "Chart Card",
+          "description": "Official wrapper for charts — title, description, and corner action button around any ChartFrame.",
+          "variants": {
+            "official": {
+              "title": "Official Wrapper",
+              "description": "title + description + children (ChartFrame)"
+            }
+          }
+        },
+        "switchField": {
+          "title": "Switch",
+          "description": "On/off in a unified row: label, description, and switch — settings row pattern.",
+          "variants": {
+            "basic": {
+              "title": "Settings Rows",
+              "description": "label + description"
+            }
+          }
+        },
+        "yesNoField": {
+          "title": "Yes / No",
+          "description": "Question with a boolean answer — ready buttons with customizable labels.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Boolean value — yesLabel/noLabel are optional"
+            }
+          }
+        },
+        "hierarchicalSelectField": {
+          "title": "Hierarchical Select",
+          "description": "Generic hierarchical selection (group → item) for any business entity, with three display shapes + search and API data support.",
+          "variants": {
+            "tabs": {
+              "title": "Tabs — tabs",
+              "description": "variant=\"tabs\" (default) — horizontal tabs + grid"
+            },
+            "columns": {
+              "title": "Columns — columns",
+              "description": "variant=\"columns\" — side groups list + panel (for many groups)"
+            },
+            "accordion": {
+              "title": "Accordion — accordion",
+              "description": "variant=\"accordion\" — collapsible groups to scan all"
+            },
+            "searchable": {
+              "title": "Search in Large Data",
+              "description": "searchable + onSearch — collapses hierarchy to flat results (API)"
+            },
+            "loading": {
+              "title": "Loading State",
+              "description": "loading — skeleton while fetching API"
+            }
+          }
+        },
+        "tagsField": {
+          "title": "Tags Field",
+          "description": "Free input for multiple tags with a maximum limit — search tags and classifications.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Enter or comma to add"
+            }
+          }
+        }
+      }
+    },
+    "dsDateMediaDemos": {
+      "composite": {
+        "availableFromLabel": "Available From",
+        "brandColorLabel": "Campaign Color",
+        "campaignFromLabel": "Campaign Start",
+        "campaignToLabel": "Campaign End",
+        "mediaLabel": "Ad Media",
+        "ratingLabel": "Property Readiness Rating"
+      },
+      "date": {
+        "availableFromLabel": "Available From",
+        "availableFromDescription": "Toggle between Umm Al-Qura and Gregorian — stored value is always ISO Gregorian.",
+        "contractDateLabel": "Contract Signing Date"
+      },
+      "dateRange": {
+        "contractFromLabel": "Contract Start",
+        "contractToLabel": "Contract End"
+      },
+      "file": {
+        "mediaLabel": "Property Photos and Video",
+        "mediaDescription": "Drag and drop photos or video — instant previews.",
+        "attachmentLabel": "Plan File (PDF/DWG)",
+        "avatarLabel": "Profile Picture"
+      },
+      "color": {
+        "brandColorLabel": "Classification Color",
+        "brandColorDescription": "Choose a preset, native picker, or type hex directly."
+      },
+      "rating": {
+        "brokerRatingLabel": "Broker Rating",
+        "serviceRatingLabel": "Service Rating",
+        "serviceRatingDescription": "Keyboard arrows supported."
+      },
+      "options": {
+        "brandPresets": {
+          "dashboardGreen": "Dashboard Green",
+          "blue": "Blue",
+          "purple": "Purple",
+          "amber": "Amber",
+          "red": "Red",
+          "emerald": "Emerald"
+        }
+      }
+    },
+    "dsDateMedia": {
+      "description": "Hijri and Gregorian dates, ranges, media uploads in three variants, color picker, and star rating.",
+      "compositeDescription": "Property ad scheduling: Hijri date + campaign range + image gallery + color + rating",
+      "components": {
+        "dateField": {
+          "title": "Date Field",
+          "description": "Picker with Umm Al-Qura and Gregorian calendars — storage is always ISO Gregorian and Latin numbers.",
+          "variants": {
+            "hijri": {
+              "title": "Hijri / Gregorian",
+              "description": "calendar=\"hijri\" — toggle inside picker"
+            },
+            "gregorian": {
+              "title": "Gregorian with Value",
+              "description": "Default ISO value"
+            }
+          }
+        },
+        "dateRangeField": {
+          "title": "Date Range",
+          "description": "Linked From/To — date order is enforced in zod schema, not inside the component.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "Contract start and end"
+            }
+          }
+        },
+        "fileField": {
+          "title": "File Upload",
+          "description": "One component with three variants: gallery for media, file for documents, avatar for profile pictures.",
+          "variants": {
+            "gallery": {
+              "title": "Media Gallery",
+              "description": "variant=\"gallery\" + maxFiles — drag, drop, and previews"
+            },
+            "single": {
+              "title": "Single Document",
+              "description": "variant=\"file\" + maxSizeMB"
+            },
+            "avatar": {
+              "title": "Profile Picture",
+              "description": "variant=\"avatar\" — standalone mode without a form"
+            }
+          }
+        },
+        "colorField": {
+          "title": "Color Picker",
+          "description": "Presets + native picker + hex input — classification and campaign colors.",
+          "variants": {
+            "presets": {
+              "title": "Brand Presets",
+              "description": "presets + eyedropper"
+            }
+          }
+        },
+        "ratingField": {
+          "title": "Star Rating",
+          "description": "Five stars built on Radix radio — full keyboard support.",
+          "variants": {
+            "basic": {
+              "title": "Basic",
+              "description": "With and without value"
+            }
+          }
+        }
+      }
+    },
+    "dsFormLayoutDemos": {
+      "steps": {
+        "basic": {
+          "label": "Basic Info",
+          "description": "Type and title"
+        },
+        "price": {
+          "label": "Price",
+          "description": "Amount and payment"
+        },
+        "location": {
+          "label": "Location",
+          "description": "City and district"
+        },
+        "media": {
+          "label": "Media",
+          "description": "Photos"
+        },
+        "review": {
+          "label": "Review",
+          "description": "Confirm and publish"
+        }
+      },
+      "permGroups": {
+        "properties": {
+          "label": "Properties",
+          "description": "Property records and listings"
+        },
+        "finance": {
+          "label": "Finance",
+          "description": "Invoices, payments, and commissions"
+        }
+      },
+      "permItems": {
+        "propertiesview": "View",
+        "propertiesedit": "Edit",
+        "propertiesdelete": "Delete",
+        "financeview": "View",
+        "financeinvoice": "Issue Invoices",
+        "financeapprove": "Approve Payment"
+      },
+      "permissionMatrix": {
+        "rolePermissionsLabel": "Role Permissions"
+      },
+      "composite": {
+        "ownerSectionTitle": "Owner Data",
+        "ownerSectionDescription": "Used in the contract and tax invoice.",
+        "ownerNameLabel": "Owner Name",
+        "ownerPhoneLabel": "Owner Mobile",
+        "pricingSectionTitle": "Pricing",
+        "priceLabel": "Asking Price",
+        "cityLabel": "City",
+        "saveButton": "Save Data",
+        "cancelButton": "Cancel",
+        "ownerNameRequired": "Owner name is required",
+        "priceRequired": "Price is required",
+        "priceInvalid": "Enter a valid price"
+      },
+      "sectionRow": {
+        "sectionTitle": "Basic Data",
+        "sectionDescription": "Section with title and description — bare without card.",
+        "nameLabel": "Name",
+        "phoneLabel": "Mobile",
+        "priceLabel": "Price"
+      },
+      "repeater": {
+        "invoiceLinesLabel": "Invoice Lines",
+        "addLineLabel": "Add Line",
+        "descriptionLabel": "Line Description",
+        "descriptionPlaceholder": "Line description",
+        "qtyLabel": "Qty",
+        "unitPriceLabel": "Unit Price",
+        "defaultDescription": "Real estate brokerage fees"
+      },
+      "formSheet": {
+        "tenantSectionTitle": "Tenant",
+        "tenantNameLabel": "Tenant Name",
+        "tenantIdLabel": "National ID",
+        "valueDurationSectionTitle": "Value & Duration",
+        "annualRentLabel": "Annual Rent",
+        "commissionLabel": "Commission",
+        "startDateLabel": "Start Date",
+        "newContractButton": "New Contract",
+        "viewOnlyButton": "View Only",
+        "createTitle": "Rental Contract",
+        "createDescription": "Fill in the contract details, then save.",
+        "createBadge": "New",
+        "viewTitle": "Contract — View Only",
+        "viewBadge": "View"
+      },
+      "crudDialog": {
+        "addClientButton": "Add Client",
+        "editClientButton": "Edit Client",
+        "createTitle": "Add Client",
+        "createDescription": "Fill in the client details, then save.",
+        "clientNameLabel": "Client Name",
+        "clientPhoneLabel": "Mobile",
+        "budgetLabel": "Budget"
+      },
+      "wizard": {
+        "typeTitle": "Property Type",
+        "typeDescription": "Select type and enter title",
+        "priceTitle": "Price & City",
+        "priceDescription": "Amount and target city",
+        "reviewTitle": "Review",
+        "reviewDescription": "Confirm and publish",
+        "propertyTypeLabel": "Property Type",
+        "titleLabel": "Title",
+        "priceLabel": "Asking Price",
+        "cityLabel": "City",
+        "publishButton": "Publish Listing",
+        "reviewSummaryTitle": "Summary Before Publishing",
+        "reviewType": "Type",
+        "reviewTitle2": "Title",
+        "reviewPrice": "Price",
+        "reviewCity": "City"
+      },
+      "stepper": {
+        "publishButton": "Publish Listing",
+        "finishButton": "Finish"
+      },
+      "options": {
+        "propertyTypes": {
+          "villa": "Villa",
+          "apartment": "Apartment",
+          "land": "Land",
+          "shop": "Shop"
+        },
+        "cities": {
+          "riyadh": "Riyadh",
+          "jeddah": "Jeddah",
+          "dammam": "Dammam"
+        },
+        "selectCities": {
+          "riyadh": "Riyadh",
+          "jeddah": "Jeddah"
+        }
+      },
+      "validation": {
+        "ownerNameRequired": "Owner name is required",
+        "priceRequired": "Price is required",
+        "pricePositive": "Enter a valid price",
+        "tenantNameRequired": "Tenant name is required",
+        "tenantIdInvalid": "Invalid national ID",
+        "annualRentRequired": "Rent value is required",
+        "annualRentPositive": "Enter a valid amount",
+        "startDateRequired": "Start date is required",
+        "clientNameRequired": "Client name is required",
+        "phoneInvalid": "Mobile must start with 05 and be 10 digits",
+        "budgetRequired": "Budget is required",
+        "budgetPositive": "Enter a valid amount",
+        "propertyTypeRequired": "Select property type",
+        "titleRequired": "Title is required",
+        "wizardPriceRequired": "Price is required",
+        "wizardPricePositive": "Enter a valid price",
+        "cityRequired": "City is required"
+      }
+    },
+    "dsFormLayout": {
+      "description": "Form layout building blocks — FormSection, FormRow, FormActions, FormStepper, FormWizard, FormSheet, CrudFormDialog, RepeaterField, and PermissionMatrix.",
+      "compositeDescription": "Complete owner data form: FormSection + FormRow + CurrencyField + PhoneField + FormActions combined",
+      "components": {
+        "formSection": {
+          "title": "FormSection + FormRow + FormActions",
+          "description": "Section container with title, description, and optional card — FormRow controls column layout.",
+          "variants": {
+            "basic": {
+              "title": "Section, Row & Actions",
+              "description": "bare + columns={2} + FormActions"
+            }
+          }
+        },
+        "formStepper": {
+          "title": "FormStepper + FormStepperNav",
+          "description": "Multi-step progress bar with navigation controls — full and compact variants.",
+          "variants": {
+            "full": {
+              "title": "Full Stepper",
+              "description": "All steps visible with icons and descriptions"
+            },
+            "compact": {
+              "title": "Compact Stepper",
+              "description": "Condensed step indicator bar"
+            }
+          }
+        },
+        "formWizard": {
+          "title": "FormWizard",
+          "description": "Multi-step form wizard with per-step validation — sidebar navigation + step content.",
+          "variants": {
+            "basic": {
+              "title": "Property Listing Wizard",
+              "description": "3 steps: type + price + review"
+            }
+          }
+        },
+        "repeaterField": {
+          "title": "RepeaterField",
+          "description": "Dynamic list of repeatable row groups — add/remove items with min and max limits.",
+          "variants": {
+            "basic": {
+              "title": "Invoice Lines",
+              "description": "description + qty + unitPrice rows"
+            }
+          }
+        },
+        "permissionMatrix": {
+          "title": "PermissionMatrix",
+          "description": "Role permission grid — groups with items and checkboxes for granular access control.",
+          "variants": {
+            "basic": {
+              "title": "Role Permissions",
+              "description": "groups with icon + description + permission items"
+            }
+          }
+        },
+        "formSheet": {
+          "title": "FormSheet",
+          "description": "Side-panel form sheet — create and view modes with title, badge, and icon.",
+          "variants": {
+            "basic": {
+              "title": "Rental Contract Sheet",
+              "description": "create + view modes with schema validation"
+            }
+          }
+        },
+        "crudFormDialog": {
+          "title": "CrudFormDialog",
+          "description": "Modal dialog for CRUD operations — create and edit modes with column grid layout.",
+          "variants": {
+            "basic": {
+              "title": "Client CRUD Dialog",
+              "description": "create + edit modes with columns={2}"
+            }
+          }
+        }
+      }
+    },
+    "dsCardsDemos": {
+      "composite": {
+        "q3RevenueTitle": "Q3 Revenue",
+        "q3RevenueHint": "92% of quarterly goal",
+        "totalSalesTitle": "Total Sales",
+        "totalSalesHint": "Units sold this quarter",
+        "occupancyRateTitle": "Occupancy Rate",
+        "occupancyRateHint": "+3% compared to last quarter",
+        "todaysTasksTitle": "Today's Tasks",
+        "todaysTasksHint": "7 high priority",
+        "totalRevenueTitle": "Total Revenue",
+        "totalRevenueSubtitle": "Compared to last quarter",
+        "newContractsTitle": "New Contracts",
+        "platformVisitsTitle": "Platform Visits",
+        "avgDealValueTitle": "Average Deal Value",
+        "salesTeamPerformance": "Sales Team Performance — Q3",
+        "cityDistributionTitle": "Properties Distribution by City",
+        "brokers": {
+          "ahmad": "Ahmad Alharbi",
+          "sara": "Sara Almalki",
+          "mohammad": "Mohammad Alotaibi",
+          "fatima": "Fatima Alzahrani",
+          "khalid": "Khalid Aldosari"
+        },
+        "cities": {
+          "riyadh": "Riyadh",
+          "jeddah": "Jeddah",
+          "dammam": "Dammam",
+          "makkah": "Makkah",
+          "makkahAlmukarramah": "Makkah Almukarramah",
+          "madinah": "Madinah",
+          "other": "Other"
+        }
+      },
+      "statCard": {
+        "totalPropertiesTitle": "Total Properties",
+        "totalPropertiesSubtitle": "This month",
+        "activeClientsTitle": "Active Clients",
+        "pendingRequestsTitle": "Pending Requests",
+        "pendingRequestsSubtitle": "Good decrease",
+        "monthlyRevenueTitle": "Monthly Revenue",
+        "dueCommissionsTitle": "Due Commissions",
+        "dueCommissionsSubtitle": "Under collection",
+        "residentialUnitsTitle": "Residential Units",
+        "residentialUnitsSubtitle": "Total inventory",
+        "commercialUnitsTitle": "Commercial Units",
+        "commercialUnitsSubtitle": "Offices and shops",
+        "monthlyCommissionsTitle": "Monthly Commissions",
+        "expiringContractsTitle": "Expiring Contracts",
+        "expiringContractsSubtitle": "Within 30 days",
+        "openComplaintsTitle": "Open Complaints",
+        "openComplaintsSubtitle": "Noticeable improvement",
+        "todaysViewingsTitle": "Today's Viewings",
+        "todaysViewingsSubtitle": "Scheduled for today",
+        "dealRank1": "Deal — 1st Place",
+        "dealRank2": "Deal — 2nd Place",
+        "dealRank3": "Deal — 3rd Place",
+        "dealRank4": "Deal — 4th Place"
+      },
+      "sparkCard": {
+        "signedContractsTitle": "Signed Contracts",
+        "conversionRateTitle": "Conversion Rate",
+        "todaysVisitsTitle": "Today's Visits",
+        "todaysVisitsSubtitle": "Compared to yesterday",
+        "incomingInquiriesTitle": "Incoming Inquiries",
+        "scheduledViewingsTitle": "Scheduled Viewings",
+        "scheduledViewingsSubtitle": "5 today + 13 this week",
+        "clientCallsTitle": "Client Calls",
+        "leadingFinanceRequestsTitle": "Leading Finance Requests",
+        "leadingFinanceRequestsSubtitle": "Decline compared to last month",
+        "avgClosingTimeTitle": "Average Closing Time",
+        "avgClosingTimeUnit": " days",
+        "avgClosingTimeSubtitle": "Increase requiring attention"
+      },
+      "gradientCard": {
+        "occupancyRateHint": "+3% this month",
+        "netProfitTitle": "Net Profit",
+        "netProfitHint": "Quarterly",
+        "activeCampaignsTitle": "Active Campaigns",
+        "activeCampaignsHint": "3 ending this week",
+        "yearlyRevenueGoalTitle": "Yearly Revenue Goal",
+        "yearlyRevenueGoalHint": "74% of 11.3M goal",
+        "soldUnitsGoalTitle": "Sold Units Goal",
+        "soldUnitsGoalHint": "82% of 150 units goal",
+        "newClientsGoalTitle": "New Clients Goal",
+        "newClientsGoalHint": "91% of 340 clients goal",
+        "commissionsGoalTitle": "Commissions Goal",
+        "commissionsGoalHint": "68% of 3.1M goal",
+        "netProfitQ3Title": "Net Profit — Q3 2025",
+        "netProfitQ3Hint": "+22.6% compared to Q3 2024",
+        "newContractsHint": "This quarter",
+        "closingRateTitle": "Closing Rate",
+        "closingRateHint": "Of total opportunities"
+      },
+      "progressCard": {
+        "brokersLeaderboardTitle": "Brokers Performance Board",
+        "q32025": "Q3 2025",
+        "deals": "Deals",
+        "slaTitle": "Service Level Agreements — SLA",
+        "sla1": "Client Response (< 2 hours)",
+        "sla2": "Contract Verification (< 24 hours)",
+        "sla3": "Request Processing (< 48 hours)",
+        "sla4": "Completed Viewings (Week)",
+        "sla5": "Processed Payments (< 5 days)"
+      },
+      "segmentBar": {
+        "portfolioDistributionTitle": "Real Estate Portfolio Distribution",
+        "residential": "Residential",
+        "commercial": "Commercial",
+        "lands": "Lands",
+        "industrial": "Industrial",
+        "residentialUnitsByCityTitle": "Residential Units by City",
+        "residentialUnits2025": "Residential Units — 2025",
+        "commercialUnits2025": "Commercial Units — 2025",
+        "available": "Available",
+        "negotiation": "In Negotiation",
+        "sold": "Sold",
+        "rented": "Rented"
+      },
+      "trendPill": {
+        "monthlyComparison": "Compared to previous month",
+        "requestsDecline": "Decline in requests",
+        "thisMonth": "This month",
+        "noticeableDecline": "Noticeable decline",
+        "unwantedIncrease": "Unwanted increase",
+        "highestLevel": "Highest level",
+        "closingTime": "Deal Closing Time",
+        "closingTimeUnit": "47 days",
+        "newClients": "New Clients"
+      },
+      "reportToolbar": {
+        "thisMonth": "This Month",
+        "thisQuarter": "This Quarter",
+        "thisYear": "This Year",
+        "financialReport": "Financial Report",
+        "selectedPeriod": "Selected Period",
+        "csvExported": "Report exported as CSV",
+        "financialPerformanceReport": "Financial Performance Report",
+        "reportSummary": "Comprehensive summary of revenue and commissions —",
+        "exported": "Report exported",
+        "netProfit": "Net Profit",
+        "dealsCount": "Number of Deals",
+        "dealsValue": "124 Deals",
+        "sar1": "4,250,000 SAR",
+        "sar2": "1,812,000 SAR",
+        "sar3": "1,180,000 SAR"
+      },
+      "topValueList": {
+        "highestValueProjects": "Highest Value Projects",
+        "project1Title": "Alnarjis Residential Project",
+        "project1Meta": "Riyadh",
+        "project2Title": "Waterfront Towers",
+        "project2Meta": "Jeddah",
+        "project3Title": "Alyasmin Commercial Complex",
+        "project3Meta": "Riyadh",
+        "project4Title": "Alshatea Suburb",
+        "project4Meta": "Dammam",
+        "highestValueLands": "Highest Value Lands",
+        "land1Title": "Commercial Land — King Fahd Road",
+        "land1Meta": "Riyadh · Commercial",
+        "land2Title": "Residential Plot — Alshatea District",
+        "land2Meta": "Jeddah · Residential",
+        "land3Title": "Industrial Land — Industrial City",
+        "land3Meta": "Dammam · Industrial",
+        "highestValue": "Highest Value",
+        "onlyProjectTitle": "Only One Project",
+        "onlyProjectMeta": "Abha"
+      },
+      "complianceBar": {
+        "msg1": "This report's data is verified and compliant with the Real Estate General Authority requirements.",
+        "reag": "Real Estate General Authority",
+        "zatca": "ZATCA",
+        "ejar": "Ejar",
+        "housing": "Ministry of Housing",
+        "synced5m": "Last synced: 5 minutes ago",
+        "msg2": "All lease contracts are verified and compliant with the Ejar platform.",
+        "synced3m": "Last synced: 3 minutes ago",
+        "msg3": "Data of 6 properties is under review by ZATCA — may take 24 hours.",
+        "zatcaReview": "ZATCA — Under Review",
+        "checked18m": "Last checked: 18 minutes ago",
+        "msg4": "3 properties need municipal license renewal — expiring in 7 days.",
+        "urgentAction": "Municipal License — Urgent Action",
+        "attentionRequired": "Attention Required"
+      }
+    },
+    "dsCards": {
+      "description": "KPI cards in all forms: standard, sparkline, gradient, with progress bars, segment distributions, and trend pills.",
+      "compositeDescription": "Comprehensive brokerage analytics dashboard: gradient goals + trend waves + team performance + city distribution.",
+      "components": {
+        "statCard": {
+          "title": "StatCard",
+          "description": "The backbone of report pages — six accent colors, trend direction, and money through amount + amountCurrency.",
+          "variants": {
+            "accents": {
+              "title": "Accent Colors and Trend",
+              "description": "accent + change/changeType"
+            },
+            "currency": {
+              "title": "Financial Cards",
+              "description": "amount + amountCurrency — printed by <Amount>"
+            },
+            "fullPalette": {
+              "title": "Full Six-Color Palette",
+              "description": "Full display of the 6 accents in real real estate scenarios"
+            },
+            "leaderboard": {
+              "title": "Top Selling Brokers Board",
+              "description": "Ranking cards without change percentage — subtitle as title"
+            }
+          }
+        },
+        "sparkStatCard": {
+          "title": "SparkStatCard",
+          "description": "Indicator with live background chart — area or bar via chart, with optional unit and currency.",
+          "variants": {
+            "area": {
+              "title": "Area Chart",
+              "description": "Default — data from oldest to newest"
+            },
+            "bar": {
+              "title": "Bar Chart",
+              "description": "chart=\"bar\" + unit/currency"
+            },
+            "dailyTracking": {
+              "title": "Daily Activity Tracking",
+              "description": "4 live indicators: visits · inquiries · viewings · calls"
+            },
+            "negativeTrend": {
+              "title": "Indicators Needing Review",
+              "description": "Documented negative trends: rose + amber"
+            }
+          }
+        },
+        "gradientStatCard": {
+          "title": "GradientStatCard",
+          "description": "Prominent card with gradient background — four variants for hero numbers at the top of pages.",
+          "variants": {
+            "variants": {
+              "title": "The Four Variants",
+              "description": "emerald · blue · violet · slate"
+            },
+            "goals": {
+              "title": "Quarterly Goals — Tracking Progress",
+              "description": "hint shows the percentage of the quarterly goal"
+            },
+            "hero": {
+              "title": "Wide Hero Card + Side Cards",
+              "description": "col-span-2 for the main indicator alongside two supporting indicators"
+            }
+          }
+        },
+        "progressStat": {
+          "title": "ProgressStat",
+          "description": "Completion percentage with semantic colors and two sizes — file completion and performance indicators.",
+          "variants": {
+            "accents": {
+              "title": "Semantic Colors",
+              "description": "accent: emerald · blue · amber · rose"
+            },
+            "sizes": {
+              "title": "Two Sizes",
+              "description": "size=\"sm\" · size=\"md\""
+            },
+            "teamLeaderboard": {
+              "title": "Brokers Performance Board",
+              "description": "Categorized bars with names, ranking, and percentages"
+            },
+            "sla": {
+              "title": "Service Level Agreements SLA",
+              "description": "Bars with descriptive labels and status colors (good / warning / critical)"
+            }
+          }
+        },
+        "segmentBar": {
+          "title": "SegmentBar",
+          "description": "Proportional distribution divided by colors with legend — donut alternative in tight spaces.",
+          "variants": {
+            "legend": {
+              "title": "With Legend",
+              "description": "showLegend + title"
+            },
+            "cityDistribution": {
+              "title": "Distribution of Units by Main Cities",
+              "description": "5 cities + 'other' category with actual numbers"
+            },
+            "listingStatus": {
+              "title": "Listed Properties Status — Comparing the Two Categories",
+              "description": "Residential/commercial bars with statuses available/rented/sold/in negotiation"
+            }
+          }
+        },
+        "trendPill": {
+          "title": "TrendPill",
+          "description": "Up or down trend with colored percentage — used inside and outside cards.",
+          "variants": {
+            "upDown": {
+              "title": "Up and Down",
+              "description": "direction + value + subtitle"
+            },
+            "inContext": {
+              "title": "Inside Mini-Indicator Grid",
+              "description": "The pill in its natural context: short indicator row + pill"
+            }
+          }
+        },
+        "reportToolbar": {
+          "title": "ReportToolbar",
+          "description": "Period picker + CSV/print export menu — common across all report and analytics pages.",
+          "variants": {
+            "periodExport": {
+              "title": "Period Picker + Export",
+              "description": "periods + period + onPeriodChange + onExportCsv"
+            },
+            "richHeader": {
+              "title": "Integrated Report Header",
+              "description": "Toolbar integrated with title and mini KPI summary"
+            }
+          }
+        },
+        "complianceBar": {
+          "title": "ComplianceBar",
+          "description": "Documenting report compliance with accreditation bodies and last sync.",
+          "variants": {
+            "basic": {
+              "title": "Basic — Verified and Compliant",
+              "description": "message + badges + syncedAt"
+            },
+            "multiState": {
+              "title": "Multiple Compliance States",
+              "description": "Verified (green) · Under Review (yellow) · Urgent Action (red)"
+            }
+          }
+        },
+        "topValueListCard": {
+          "title": "TopValueListCard",
+          "description": "List sorted descendingly with background percentage bar and crown for the top — one display model { id, title, meta, value }.",
+          "variants": {
+            "projects": {
+              "title": "Basic — Highest Value Projects",
+              "description": "items sorted descendingly; bar relative to items[0]"
+            },
+            "lands": {
+              "title": "Lands Data — Same Component",
+              "description": "meta holds 'City · Subdivision' instead of city alone"
+            },
+            "single": {
+              "title": "Single Item",
+              "description": "Bar fills 100% and crown for the top"
+            }
+          }
+        }
+      }
+    },
+    "dsTablesDemos": {
+      "viewAction": "View",
+      "latestContracts": "Latest Contracts"
+    },
+    "dsTables": {
+      "description": "Schema-driven DataGrid engine — quick search/filters, row selection, export, with real project examples.",
+      "compositeDescription": "Full Contracts Grid: Search + Status Quick Filter + Row Selection + CSV Export",
+      "components": {
+        "dataGrid": {
+          "title": "Full Grid",
+          "description": "Unified engine reading config from config/tables — all columns, filters, and actions from the schema.",
+          "variants": {
+            "clientsGrid": {
+              "title": "Clients Grid — All Cell Types",
+              "description": "user-info · status-badge · phone · count-badge · date — from clientColumns"
+            },
+            "leadsGrid": {
+              "title": "Leads Grid — Stage Filter",
+              "description": "Different quickFilters (Stage instead of Status) from leadColumns"
+            }
+          }
+        },
+        "embeddedGrid": {
+          "title": "Embedded Grid",
+          "description": "Embedded mode inside a main panel — no toolbar, no pagination, and no card wrapper.",
+          "variants": {
+            "embeddedList": {
+              "title": "Embedded List in Card",
+              "description": "toolbar={false} pagination={false} frame=\"none\""
+            }
+          }
+        }
+      }
+    },
+    "dsChartsDemos": {
+      "revenue": "Revenue",
+      "expenses": "Expenses",
+      "profit": "Profit",
+      "inflow": "Inflow",
+      "outflow": "Outflow",
+      "incomeTitle": "Revenue, Expenses, and Profit",
+      "sourceDistribution": "Revenue Source Distribution",
+      "salesQ1": "Q1",
+      "salesQ2": "Q2",
+      "salesQ3": "Q3",
+      "salesQ4": "Q4",
+      "jan": "Jan",
+      "feb": "Feb",
+      "mar": "Mar",
+      "apr": "Apr",
+      "may": "May",
+      "jun": "Jun",
+      "jul": "Jul",
+      "aug": "Aug",
+      "sep": "Sep",
+      "oct": "Oct",
+      "nov": "Nov",
+      "dec": "Dec",
+      "periodAnnual": "Annual",
+      "periodQuarterly": "Quarterly",
+      "periodMonthly": "Monthly",
+      "periodDaily": "Daily",
+      "periodWeekly": "Weekly",
+      "salesTitle": "Sales",
+      "stats": "Statistics",
+      "salesStatsTitle": "Sales Statistics",
+      "propertySales": "Property Sales",
+      "rentalCommissions": "Rental Commissions",
+      "otherRevenues": "Other Revenues",
+      "range7d": "7 Days",
+      "range30d": "30 Days",
+      "range12m": "12 Months",
+      "daySat": "Sat",
+      "daySun": "Sun",
+      "dayMon": "Mon",
+      "dayTue": "Tue",
+      "dayWed": "Wed",
+      "dayThu": "Thu",
+      "dayFri": "Fri",
+      "week1": "W1",
+      "week2": "W2",
+      "week3": "W3",
+      "week4": "W4",
+      "week5": "W5",
+      "week6": "W6",
+      "salesReportTitle": "Sales Report",
+      "sales2022": "Sales 2022",
+      "vsLastYear": "vs Last Year",
+      "realtimeCustomers": "Real-time Customers",
+      "customers": "Customers",
+      "male": "Male",
+      "female": "Female",
+      "ageGenderTitle": "Age & Gender",
+      "total": "Total",
+      "rangeQuarter": "Quarterly",
+      "rangeSemester": "Semi-Annual",
+      "activity": "Activity",
+      "onlineUsers": "Online Users",
+      "totalRevenue": "Total Revenue",
+      "cashFlow": "Cash Flow",
+      "last6Months": "Last 6 Months — In and Out"
+    },
+    "dsCharts": {
+      "description": "Recharts inside ChartFrame with theme palette — unified tip, legend, palette, and compact currency format.",
+      "compositeDescription": "Financial analysis panel: Composed revenue chart + revenue source donut side-by-side",
+      "components": {
+        "composedChart": {
+          "title": "Composed Chart",
+          "description": "Revenue and expense bars with profit line — financial reports panel style.",
+          "variants": {
+            "barLine": {
+              "title": "Bars + Line",
+              "description": "Bar × 2 + Line inside ChartFrame + ChartTip with SAR format"
+            }
+          }
+        },
+        "seriesReportChart": {
+          "title": "Series Report Panel",
+          "description": "Unified time-series report panel: header with title, toggleable legend badges, range switcher, and chart body. The type (line · area · bars) is a single prop.",
+          "variants": {
+            "line": {
+              "title": "kind=\"line\"",
+              "description": "Dashed lines — for trends over time"
+            },
+            "area": {
+              "title": "kind=\"area\"",
+              "description": "Gradient area per series — for cumulative volume"
+            },
+            "bar": {
+              "title": "kind=\"bar\"",
+              "description": "Adjacent bars — for comparing periods"
+            }
+          }
+        },
+        "areaChart": {
+          "title": "Area Chart",
+          "description": "Manually built area charts inside ChartFrame — header with KPI indicator and range switcher, with two display styles (gradient area · stepped area).",
+          "variants": {
+            "gradient": {
+              "title": "Gradient Area",
+              "description": "Smooth area chart with gradient + KPI and range switcher (daily · weekly · annual) and SAR formatted tip"
+            },
+            "step": {
+              "title": "Stepped Area",
+              "description": "Stepped line chart with light fill + KPI and change indicator — for real-time trends"
+            }
+          }
+        },
+        "barChart": {
+          "title": "Bar Chart",
+          "description": "Horizontal bars for expense categories — layout=\"vertical\".",
+          "variants": {
+            "horizontal": {
+              "title": "Horizontal Bars",
+              "description": "layout=\"vertical\" — for long labels"
+            },
+            "vertical": {
+              "title": "Vertical Bars",
+              "description": "VerticalBarsChart — value columns with rounded ends over a background track reaching axis ceiling, with segmented range switcher"
+            }
+          }
+        },
+        "pieChart": {
+          "title": "Pie Chart",
+          "description": "Revenue sources donut with theme palette and legend.",
+          "variants": {
+            "donutLegend": {
+              "title": "Donut + Legend",
+              "description": "Pie + Cell per slice + ChartLegend"
+            }
+          }
+        },
+        "chartCard": {
+          "title": "Chart Card",
+          "description": "Official wrapper for charts — title, description, and corner action button around any ChartFrame.",
+          "variants": {
+            "official": {
+              "title": "Official Wrapper",
+              "description": "title + description + children (ChartFrame)"
+            }
+          }
+        }
+      }
+    },
+    "dsDetailViewDemos": {
+      "forSale": "For Sale",
+      "duplexVilla": "Duplex Villa — Al Yasmin",
+      "sqm": "sqm",
+      "rooms": "Rooms",
+      "floors": "Floors",
+      "builtYear": "Built Year",
+      "location": "Location",
+      "riyadhYasmin": "Riyadh · Al Yasmin",
+      "owner": "Owner",
+      "khalidAlmutairi": "Khalid Almutairi",
+      "askingPrice": "Asking Price",
+      "sidebar": "Sidebar (bar)",
+      "underline": "Underline",
+      "dot": "Dot",
+      "action": "Action",
+      "withAction": "With action on the side",
+      "contractData": "Contract Data",
+      "contractNumber": "Contract Number",
+      "tenant": "Tenant",
+      "duration": "Duration",
+      "oneYear": "One Year",
+      "property": "Property",
+      "client": "Client",
+      "contract": "Contract",
+      "occupancy": "Occupancy",
+      "referenceNumber": "Ref Number",
+      "city": "City",
+      "riyadh": "Riyadh",
+      "area": "Area",
+      "price": "Price",
+      "revenue": "Revenue",
+      "newContracts": "New Contracts",
+      "pendingRequests": "Pending Requests",
+      "mobile": "Mobile",
+      "totalBeforeTax": "Total Before Tax",
+      "vat": "VAT (15%)",
+      "totalDue": "Total Due",
+      "contractCreated": "Contract Created",
+      "contractCreatedMeta": "2026/07/01 · Khalid",
+      "managementApproval": "Management Approval",
+      "afterDocReview": "After document review",
+      "waitingTenantSignature": "Waiting Tenant Signature",
+      "sentForSignature": "Sent for signature",
+      "activationAndArchiving": "Activation and Archiving"
+    },
+    "dsDetailView": {
+      "description": "Shared detail view primitives (properties/[id] · projects/[id] · …) + Amount — unified currency display.",
+      "compositeDescription": "Property detail card: SurfaceCard + SectionTitle + StatCell + InfoRow + Amount combined",
+      "components": {
+        "money": {
+          "title": "Money Display",
+          "description": "The approved money renderer (Amount): required currency, Latin digits and the currency sign, compacted by context (kpi / list / table) and exact in details.",
+          "variants": {
+            "sizesAndFormats": {
+              "title": "Contexts and Formats",
+              "description": "context + compact — rules in docs/amount-display"
+            }
+          }
+        },
+        "sectionTitle": {
+          "title": "Section Title",
+          "description": "Section header in three styles: bar, underline, dot — with optional action.",
+          "variants": {
+            "threeStyles": {
+              "title": "Three Styles",
+              "description": "variant: bar · underline · dot + action"
+            }
+          }
+        },
+        "surfaceCard": {
+          "title": "Surface Card",
+          "description": "Unified card container for detail sections — consistent border and background.",
+          "variants": {
+            "detailSection": {
+              "title": "Detail Section",
+              "description": "children + id for anchor navigation"
+            }
+          }
+        },
+        "statCell": {
+          "title": "Stat Cell",
+          "description": "Value + label + icon in a compact cell — for detail stat rows.",
+          "variants": {
+            "statRow": {
+              "title": "Stat Row",
+              "description": "icon + value + label + accent"
+            }
+          }
+        },
+        "dataRow": {
+          "title": "Data Row",
+          "description": "Label/value row with icon — for data lists inside cards.",
+          "variants": {
+            "dataList": {
+              "title": "Data List",
+              "description": "icon + label + value"
+            }
+          }
+        },
+        "metricTile": {
+          "title": "Metric Tile",
+          "description": "Metric with value, label, and delta — plain and soft styles.",
+          "variants": {
+            "withDelta": {
+              "title": "With Delta",
+              "description": "variant: plain · soft + delta + accent"
+            }
+          }
+        },
+        "infoRow": {
+          "title": "Info Row",
+          "description": "Info row with icon and copyable value — card or bare style.",
+          "variants": {
+            "cardCopy": {
+              "title": "Card + Copy",
+              "description": "variant: card · bare + copyable + accent"
+            }
+          }
+        },
+        "summaryRow": {
+          "title": "Summary Row",
+          "description": "Financial summary row with icon and value color — invoice and contract totals.",
+          "variants": {
+            "invoiceSummary": {
+              "title": "Invoice Summary",
+              "description": "icon + label + value + tone"
+            }
+          }
+        },
+        "timeline": {
+          "title": "Timeline",
+          "description": "Vertical event track with status tones — lifecycle of contracts and requests.",
+          "variants": {
+            "contractPath": {
+              "title": "Contract Path",
+              "description": "items[]: icon + title + detail + meta + tone"
+            }
+          }
+        }
+      }
+    },
+    "dsFileManagerDemos": {
+      "storageSpace": "Storage Space",
+      "usedOf": "54.2 GB of 100 GB",
+      "images": "Images",
+      "video": "Video",
+      "documents": "Documents",
+      "other": "Other",
+      "root": "Root",
+      "realEstateProjects": "Real Estate Projects",
+      "narjesSuburb": "Narjes Suburb",
+      "marketingImages": "Marketing Images",
+      "activeView": "Active View:",
+      "waterfront": "Waterfront",
+      "blueprints": "Blueprints",
+      "contractsAndDocs": "Contracts and Documents",
+      "financialReport": "financial-report.pdf",
+      "rightClick": "Right click",
+      "preview": "Preview",
+      "download": "Download",
+      "delete": "Delete",
+      "towerFacade": "tower-facade.jpg",
+      "buildingPermit": "building-permit.pdf",
+      "narjesProject": "Narjes Project",
+      "itemsCount": "12 items"
+    },
+    "dsFileManager": {
+      "description": "File management module primitives: progress bar, breadcrumb, view toggle, folder tree, context menu, and storage meter.",
+      "compositeDescription": "Segmented storage meter combining Progress + SegmentBar",
+      "components": {
+        "progress": {
+          "title": "Progress Bar",
+          "description": "RTL-safe progress bar for uploads and quotas, with customizable indicator color based on status.",
+          "variants": {
+            "differentStates": {
+              "title": "Different Percentages and States",
+              "description": "value + indicatorClassName"
+            }
+          }
+        },
+        "breadcrumb": {
+          "title": "Breadcrumb",
+          "description": "Clickable breadcrumb path with logical direction separator for navigating between folders.",
+          "variants": {
+            "folderPath": {
+              "title": "Folder Path",
+              "description": "BreadcrumbLink + BreadcrumbPage"
+            }
+          }
+        },
+        "toggleGroup": {
+          "title": "View Toggle",
+          "description": "Exclusive button group for toggling view modes (grid/list/table/gallery).",
+          "variants": {
+            "modes": {
+              "title": "Mode Switcher",
+              "description": "type=single + value + onValueChange"
+            }
+          }
+        },
+        "tree": {
+          "title": "Folder Tree",
+          "description": "Collapsible tree with smooth motion (framer-motion) to display folder hierarchy.",
+          "variants": {
+            "hierarchy": {
+              "title": "Hierarchy Tree",
+              "description": "TreeItem + expanded + onToggle"
+            }
+          }
+        },
+        "contextMenu": {
+          "title": "Context Menu",
+          "description": "Right-click menu for file actions (preview/download/delete) with a destructive item.",
+          "variants": {
+            "fileActions": {
+              "title": "File Actions",
+              "description": "ContextMenuItem + variant=destructive"
+            }
+          }
+        },
+        "fileCard": {
+          "title": "File Card",
+          "description": "Mini card with category-colored icon or real image preview.",
+          "variants": {
+            "grid": {
+              "title": "Card Grid",
+              "description": "Category Icon + Name + Size"
+            }
+          }
+        }
+      }
+    },
+    "dsMediaDemos": {
+      "facade": "Facade",
+      "lounge": "Lounge",
+      "kitchen": "Kitchen",
+      "pool": "Pool",
+      "villaFrontFacade": "Villa Front Facade",
+      "mainLounge": "Main Lounge",
+      "equippedKitchen": "Equipped Kitchen",
+      "outdoorPool": "Outdoor Pool",
+      "villaImages": "Villa Images",
+      "clickStackToOpen": "Click stack to open full gallery",
+      "property4Images": "Property with 4 images",
+      "fourImagesPlusVideo": "4 Images + Video",
+      "property2Images": "Property with 2 images",
+      "twoImages": "2 Images",
+      "clickImageToZoom": "Click any image — zoom, pan, and navigate",
+      "openImageEditor": "Open Image Editor",
+      "lastSavedCaption": "Last saved caption:",
+      "drawCommentsArrows": "Draw, comments, arrows, and undo/redo",
+      "villaFacade": "Villa Facade",
+      "imageZoomDrag": "Image (Zoom/Drag)",
+      "documentRichFallback": "Document (Rich fallback)",
+      "unifiedFullscreenViewer": "Unified fullscreen viewer: Image/Video/Audio + loading and error states; documents show a fallback, never an embedded PDF",
+      "image34MB": "Image · 3.4 MB",
+      "salesContractPdf": "sales-contract.pdf",
+      "pdf15MB": "PDF · 1.5 MB"
+    },
+    "dsMedia": {
+      "description": "Reusable image components: preview stack, zoom/navigate gallery, and drawing/caption editor.",
+      "compositeDescription": "Property image stack opening the full ImageLightbox gallery",
+      "components": {
+        "mediaStack": {
+          "title": "Media Stack",
+          "description": "Stacked preview of first two images with +N badge and video indicator — property cards style.",
+          "variants": {
+            "differentCounts": {
+              "title": "Different Image Counts",
+              "description": "images[] + hasVideo + onOpen"
+            }
+          }
+        },
+        "imageLightbox": {
+          "title": "Zoom Gallery",
+          "description": "Fullscreen gallery with zoom, drag, and navigation between images with a caption per image.",
+          "variants": {
+            "gridOpensGallery": {
+              "title": "Grid Opens Gallery",
+              "description": "images[] + index + open + onIndexChange"
+            }
+          }
+        },
+        "imageEditor": {
+          "title": "Image Editor",
+          "description": "Image drawing and caption editor — pens, arrows, rectangles, text, and undo/redo.",
+          "variants": {
+            "openEditor": {
+              "title": "Open Editor",
+              "description": "open + src + onSave(result) — returns dataUrl + caption"
+            }
+          }
+        },
+        "mediaViewer": {
+          "title": "Media Viewer",
+          "description": "Unified fullscreen viewer for a single file: image (zoom/drag), video, audio — with loading/error states, and a rich fallback for documents and sourceless files (no embedded PDF).",
+          "variants": {
+            "multipleTypes": {
+              "title": "Multiple Types",
+              "description": "open + type + src + fileName + fallback + onEdit/onDownload"
+            }
+          }
+        }
+      }
+    },
+    "dsSurfacesDemos": {
+      "duplexVillaYasmine": "Duplex Villa — Al Yasmine District",
+      "residentialRiyadhForSale": "Residential Property · Riyadh · For Sale",
+      "active": "Active",
+      "overview": "Overview",
+      "specifications": "Specifications",
+      "documents": "Documents",
+      "villaDescription": "Modern villa with an area of 420 sq.m., five rooms, luxury finishing, and a prime location near services.",
+      "villaSpecs": "Area: 420 sqm · Rooms: 5 · Bathrooms: 4 · Floors: 2.",
+      "villaDocs": "Title Deed · Building Permit · Approved Blueprint.",
+      "askingPrice": "Asking Price",
+      "price185": "1,850,000 SAR",
+      "viewDetails": "View Details",
+      "edit": "Edit",
+      "cardTitle": "Card Title",
+      "briefSecondaryDescription": "A brief secondary description for the card.",
+      "cardContentText": "Card content — text, fields, or any elements.",
+      "withActionAndFooter": "With Action and Footer",
+      "buttonInCorner": "Button in the corner and buttons below.",
+      "add": "Add",
+      "cardActionAutoCorner": "CardAction is automatically placed in the corner.",
+      "action": "Action",
+      "revenue": "Revenue",
+      "currentQuarter": "Current Quarter",
+      "revenueAmount": "4,250,000 SAR",
+      "comparedToPrevious": "+12.4% compared to previous",
+      "firstSection": "First Section",
+      "contentBeforeHorizontal": "Content before the horizontal separator.",
+      "secondSection": "Second Section",
+      "contentAfterHorizontal": "Content after the horizontal separator.",
+      "view": "View",
+      "delete": "Delete",
+      "all": "All",
+      "archived": "Archived",
+      "viewAllItems": "View all items.",
+      "activeItemsOnly": "Active items only.",
+      "archivedItems": "Archived items.",
+      "details": "Details",
+      "activity": "Activity",
+      "settings": "Settings",
+      "underlineStyle": "Underline style — for tabs inside cards.",
+      "activityLog": "Activity log.",
+      "itemSettings": "Item settings.",
+      "realEstate": "Real Estate",
+      "manageRealEstateRecords": "Manage real estate records, listings, and locations.",
+      "addRealEstate": "Add Property",
+      "financialCenter": "Financial Center",
+      "unifiedFinancialOverview": "A unified view of all financial operations."
+    },
+    "dsSurfaces": {
+      "description": "Surfaces and containers that hold content: cards, separators, tabs, and a unified page header.",
+      "compositeDescription": "Full property details card: Card + Tabs + Separator + footer with buttons",
+      "components": {
+        "card": {
+          "title": "Card",
+          "description": "Primary container — header, description, action, content, and footer, in default and prominent spark variants.",
+          "variants": {
+            "basicAndAction": {
+              "title": "Basic and Action",
+              "description": "CardHeader/Title/Description/Content/Action/Footer"
+            },
+            "spark": {
+              "title": "Prominent Spark Style",
+              "description": "variant=\"spark\" — top bar and corner glow"
+            }
+          }
+        },
+        "separator": {
+          "title": "Separator",
+          "description": "Horizontal or vertical dividing line between groups and actions.",
+          "variants": {
+            "horizontalVertical": {
+              "title": "Horizontal and Vertical",
+              "description": "orientation: horizontal (default) · vertical"
+            }
+          }
+        },
+        "tabs": {
+          "title": "Tabs",
+          "description": "Switch between content panels — filled default style and underline line style.",
+          "variants": {
+            "filled": {
+              "title": "Filled",
+              "description": "Default TabsList variant"
+            },
+            "line": {
+              "title": "Underline",
+              "description": "TabsList variant=\"line\""
+            }
+          }
+        },
+        "pageHeader": {
+          "title": "Page Header",
+          "description": "Unified header at the top of every page — icon, title, description, and action buttons.",
+          "variants": {
+            "withActions": {
+              "title": "With Actions",
+              "description": "icon + title + description + actions"
+            },
+            "withoutActions": {
+              "title": "Without Actions",
+              "description": "Minimal — icon, title, and description"
+            }
+          }
+        }
+      }
+    },
+    "dsOverlaysDemos": {
+      "openDialog": "Open Dialog",
+      "confirmPublish": "Confirm Publish",
+      "publishDescription": "The property will appear in public search results upon confirmation.",
+      "cancel": "Cancel",
+      "confirmPublishButton": "Confirm Publish",
+      "popover": "Popover",
+      "quickShortcut": "Quick Shortcut",
+      "miniContentNextToTrigger": "Mini content next to the trigger.",
+      "hoverCard": "Hover Card",
+      "khalidAlmutairi": "Khalid Almutairi",
+      "certifiedBrokerRiyadh": "Certified Broker · Riyadh",
+      "deleteProperty": "Delete Property",
+      "cannotBeUndone": "This action cannot be undone. The property and all its data will be permanently deleted.",
+      "permanentDelete": "Permanent Delete",
+      "openBottomPanel": "Open Bottom Panel",
+      "filterResults": "Filter Results",
+      "slidingBottomPanel": "Sliding bottom panel — ideal for mobile and maps.",
+      "residential": "Residential",
+      "commercial": "Commercial",
+      "lands": "Lands",
+      "industrial": "Industrial",
+      "apply": "Apply",
+      "close": "Close",
+      "quickActions": "Quick Actions",
+      "propertyActions": "Property Actions",
+      "createContract": "Create Contract",
+      "issueInvoice": "Issue Invoice",
+      "assignToBroker": "Assign to Broker",
+      "certifiedRealEstateBroker": "Certified Real Estate Broker · Riyadh",
+      "deals": "Deals",
+      "rating": "Rating",
+      "top": "Top",
+      "right": "Right",
+      "bottom": "Bottom",
+      "left": "Left",
+      "tooltipFrom": "Tooltip from",
+      "searchPageOrAction": "Search for a page or action...",
+      "noResults": "No results.",
+      "navigation": "Navigation",
+      "realEstate": "Real Estate",
+      "clients": "Clients",
+      "projects": "Projects",
+      "actions": "Actions",
+      "advancedSearch": "Advanced Search",
+      "newContract": "New Contract"
+    },
+    "dsOverlays": {
+      "description": "Elements that float above the page: dialogs, bottom panels, popovers, hover cards, and command palettes.",
+      "compositeDescription": "Layers bar: Confirm dialog + popover + hover card for broker profile",
+      "components": {
+        "dialog": {
+          "title": "Dialog",
+          "description": "Standard modal window — confirmations and details. Foundation for CrudFormDialog.",
+          "variants": {
+            "confirmAction": {
+              "title": "Confirm Action",
+              "description": "Trigger + Content + Header + Footer + Close"
+            }
+          }
+        },
+        "drawer": {
+          "title": "Drawer",
+          "description": "Sliding panel from the bottom — ideal for mobile and map overlays.",
+          "variants": {
+            "filterPanel": {
+              "title": "Filter Panel",
+              "description": "Trigger + Content + Header + Footer"
+            }
+          }
+        },
+        "popover": {
+          "title": "Popover",
+          "description": "Mini content that appears next to a trigger — quick actions and pickers.",
+          "variants": {
+            "quickActions": {
+              "title": "Quick Actions",
+              "description": "Trigger + Content"
+            }
+          }
+        },
+        "hoverCard": {
+          "title": "Hover Card",
+          "description": "Preview on hover — user and property profiles without clicking.",
+          "variants": {
+            "brokerProfile": {
+              "title": "Broker Profile",
+              "description": "Trigger + Content — appears on hover"
+            }
+          }
+        },
+        "tooltip": {
+          "title": "Tooltip",
+          "description": "Brief text hint on hover — for icon buttons and condensed controls.",
+          "variants": {
+            "fourDirections": {
+              "title": "Four Directions",
+              "description": "TooltipContent side: top · right · bottom · left"
+            }
+          }
+        },
+        "command": {
+          "title": "Command Palette",
+          "description": "Grouped search menu — command palette and global search (⌘K).",
+          "variants": {
+            "groupedSearch": {
+              "title": "Grouped Search",
+              "description": "Input + List + Group + Item + Empty"
+            }
+          }
+        }
+      }
+    },
+    "dsFeedbackDemos": {
+      "contractSavedSuccessfully": "Contract saved successfully",
+      "copySentForSignature": "A copy was sent to the tenant for electronic signature.",
+      "active": "Active",
+      "underReview": "Under Review",
+      "expired": "Expired",
+      "new": "New",
+      "draft": "Draft",
+      "salesTeam": "Sales Team — 8 members",
+      "default": "Default",
+      "secondary": "Secondary",
+      "selected": "Selected",
+      "ghost": "Ghost",
+      "destructive": "Destructive",
+      "completed": "Completed",
+      "warning": "Warning",
+      "info": "Info",
+      "special": "Special",
+      "verified": "Verified",
+      "expiringSoon": "Expiring Soon",
+      "tag": "Tag",
+      "neutral": "Neutral",
+      "planned": "Planned",
+      "canEditBeforeSending": "You can edit the contract before sending it for signature.",
+      "cannotBeUndoneAfterSave": "This action cannot be undone after saving.",
+      "changesSavedSuccessfully": "Changes saved successfully",
+      "failedToSaveData": "Failed to save data",
+      "youHave3ContractsExpiring": "You have 3 contracts expiring this week",
+      "offerSent": "Offer sent",
+      "clientWillReceiveNotification": "The client will receive a notification in minutes.",
+      "undo": "Undo",
+      "withAction": "With Action",
+      "loading": "Loading..."
+    },
+    "dsFeedback": {
+      "description": "Feedback elements: semantic and status badges, alerts, toast notifications, avatars, and loading skeletons.",
+      "compositeDescription": "Status notification card: success alert + status badges + avatar group",
+      "components": {
+        "badge": {
+          "title": "Badge",
+          "description": "Compact tag with standard and semantic styles — replaces handwritten status badges.",
+          "variants": {
+            "basicStyles": {
+              "title": "Basic Styles",
+              "description": "default · secondary · outline · ghost · destructive"
+            },
+            "semanticStyles": {
+              "title": "Semantic Styles",
+              "description": "success · warning · info · teal"
+            },
+            "withIcon": {
+              "title": "With Icon",
+              "description": "className=\"gap-1\" + size-3 icon"
+            }
+          }
+        },
+        "statusBadge": {
+          "title": "Status Badge",
+          "description": "Approved status badge in reports and tables — seven semantic dark/light tones.",
+          "variants": {
+            "sevenTones": {
+              "title": "Seven Tones",
+              "description": "tone: success · info · warning · destructive · secondary · outline"
+            }
+          }
+        },
+        "alert": {
+          "title": "Alert",
+          "description": "Prominent message with title, description, and icon — for information and warnings within pages.",
+          "variants": {
+            "infoAndWarning": {
+              "title": "Info and Warning",
+              "description": "variant: default · destructive"
+            }
+          }
+        },
+        "toast": {
+          "title": "Toast (sonner)",
+          "description": "Transient notifications — success, error, info, with description and optional action. Click to try.",
+          "variants": {
+            "fourTypes": {
+              "title": "Four Types",
+              "description": "toast.success · error · info · with action"
+            }
+          }
+        },
+        "avatar": {
+          "title": "Avatar",
+          "description": "Image or initials in three sizes, with status badge and overlapping groups.",
+          "variants": {
+            "sizes": {
+              "title": "Sizes",
+              "description": "size: sm · default · lg + fallback icon"
+            },
+            "withStatusBadge": {
+              "title": "With Status Badge",
+              "description": "AvatarBadge — activity dot or icon"
+            },
+            "overlappingGroup": {
+              "title": "Overlapping Group",
+              "description": "AvatarGroup + AvatarGroupCount"
+            }
+          }
+        },
+        "skeleton": {
+          "title": "Skeleton",
+          "description": "Pulsing placeholder elements while fetching data — cards and lists.",
+          "variants": {
+            "cardSkeleton": {
+              "title": "Card Skeleton",
+              "description": "Composite Skeleton shapes"
+            },
+            "listSkeleton": {
+              "title": "List Skeleton",
+              "description": "Repeating rows + loading indicator"
+            }
+          }
+        }
+      }
+    }
+  },
+  "nav.items": {
+    "designSystem": "Design System",
+    "designSystemOverview": "Overview",
+    "dsButtons": "Buttons & Actions",
+    "dsTextFields": "Text Fields",
+    "dsNumericFields": "Numeric Fields",
+    "dsIdentityFields": "Identity Fields",
+    "dsChoiceFields": "Choice Fields",
+    "dsDateMedia": "Date & Media",
+    "dsFormLayout": "Form Layout",
+    "dsCards": "Cards & KPIs",
+    "dsTables": "Tables",
+    "dsCharts": "Charts",
+    "dsDetailView": "Detail View",
+    "dsMedia": "Media",
+    "dsFileManager": "File Explorer",
+    "dsMaps": "Maps",
+    "dsSurfaces": "Surfaces & Containers",
+    "dsOverlays": "Overlays & Menus",
+    "dsFeedback": "Badges & Alerts"
+  }
+}

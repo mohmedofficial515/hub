@@ -18,6 +18,7 @@ dashboard/<page-slug>/           dashboard page (e.g. bookings-list)
     i18n.ts                      ar / en strings
     review.md                    ux-critic report
 _templates/                      copy these to start a page or a version
+reference/                       read-only code kept for reference, never built (see its README)
 ```
 
 ## Running the lab
