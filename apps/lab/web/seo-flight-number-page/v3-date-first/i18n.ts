@@ -1,0 +1,58 @@
+/** Strings of v3-date-first: the shared ones plus what the ticket, date picker and section tabs add. */
+import { common } from '../_shared/strings';
+
+export const messages = {
+  ar: {
+    ...common.ar,
+    x: {
+      tabsAria: 'أقسام الصفحة',
+      tabDates: 'التواريخ',
+      tabSchedule: 'الجدول',
+      tabDetails: 'التفاصيل',
+      tabSimilar: 'رحلات مشابهة',
+      tabFaq: 'أسئلة',
+      pickTitle: 'اختر تاريخ السفر',
+      pickLead: 'الأيام الرمادية لا تعمل فيها الرحلة.',
+      pickAria: 'تواريخ الرحلة',
+      selected: 'التاريخ المختار',
+      noFlightDay: 'لا رحلة',
+      ticketAria: 'بطاقة الرحلة',
+      scheduleTitle: 'الجدول',
+      detailsTitle: 'الطائرة والأمتعة',
+      stepDepart: 'مغادرة {city}',
+      stepArrive: 'وصول {city}',
+      stepFlight: 'في الجو {d}',
+      fareFor: 'سعر {date}',
+      similarSeen: 'من {price}',
+      similarNoPrice: 'السعر عند البحث',
+      noDate: 'لا تواريخ قادمة',
+    },
+  },
+  en: {
+    ...common.en,
+    x: {
+      tabsAria: 'Page sections',
+      tabDates: 'Dates',
+      tabSchedule: 'Schedule',
+      tabDetails: 'Details',
+      tabSimilar: 'Similar',
+      tabFaq: 'FAQ',
+      pickTitle: 'Pick your travel date',
+      pickLead: 'Grey days have no flight.',
+      pickAria: 'Flight dates',
+      selected: 'Selected date',
+      noFlightDay: 'No flight',
+      ticketAria: 'Flight ticket',
+      scheduleTitle: 'Schedule',
+      detailsTitle: 'Aircraft and baggage',
+      stepDepart: 'Leave {city}',
+      stepArrive: 'Reach {city}',
+      stepFlight: 'In the air {d}',
+      fareFor: 'Fare for {date}',
+      similarSeen: 'From {price}',
+      similarNoPrice: 'Price when you search',
+      noDate: 'No upcoming dates',
+    },
+  },
+};
+export type Messages = (typeof messages)['ar'];

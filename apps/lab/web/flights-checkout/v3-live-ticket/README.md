@@ -1,7 +1,7 @@
----
+﻿---
 version: v3-live-ticket
 title: Live ticket (fix round 1)
-status: approved # draft | review | approved | rejected | ported
+status: rejected # draft | review | approved | rejected | ported
 base: v2-live-ticket
 created: 2026-11-21
 tokens: override # tokens.css: develop's primitives + semantic roles, scoped to this version

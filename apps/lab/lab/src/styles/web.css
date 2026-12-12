@@ -10,6 +10,8 @@
 :root {
   --font-tajawal: 'Tajawal';
   --font-cairo: 'Cairo';
+  /* The site's family (globals.css --font-sans reads it); next/font sets it on <body>, Cairo by default. */
+  --font-site: 'Cairo';
   --font-geist-sans: ui-sans-serif, system-ui, sans-serif;
   --font-geist-mono: ui-monospace, monospace;
 }
