@@ -1,0 +1,38 @@
+[
+  {
+    "name": "before-traveller-1440x789-ar-light-empty",
+    "dialog": "672x710",
+    "body": null,
+    "pane": null,
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "before-traveller-1440x789-en-light-empty",
+    "dialog": "672x710",
+    "body": null,
+    "pane": null,
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "before-traveller-1366x657-ar-light-empty",
+    "dialog": "672x591",
+    "body": null,
+    "pane": null,
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "before-traveller-390x844-ar-light-empty",
+    "dialog": "358x760",
+    "body": null,
+    "pane": null,
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  }
+]

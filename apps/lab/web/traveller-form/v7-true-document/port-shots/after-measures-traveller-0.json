@@ -1,0 +1,254 @@
+[
+  {
+    "name": "after-traveller-1440x789-ar-light-empty",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "553x445",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-ar-light-filled",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "479x439",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-ar-light-errors",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "479x439",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-ar-light-id",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "534x419",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-ar-dark-empty",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "553x445",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-ar-dark-filled",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "479x439",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-en-light-empty",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "553x445",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-en-light-filled",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "479x439",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-en-light-errors",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "479x439",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-en-light-id",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "534x439",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-en-dark-empty",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "553x445",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1440x789-en-dark-filled",
+    "dialog": "1320x741",
+    "body": "910/573",
+    "pane": "573/573",
+    "doc": "479x439",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1366x657-ar-light-empty",
+    "dialog": "1318x609",
+    "body": "910/441",
+    "pane": "441/441",
+    "doc": "365x313",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1366x657-ar-light-filled",
+    "dialog": "1318x609",
+    "body": "910/441",
+    "pane": "441/441",
+    "doc": "291x307",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1366x657-ar-dark-empty",
+    "dialog": "1318x609",
+    "body": "910/441",
+    "pane": "441/441",
+    "doc": "365x313",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1366x657-ar-dark-filled",
+    "dialog": "1318x609",
+    "body": "910/441",
+    "pane": "441/441",
+    "doc": "291x307",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1366x657-en-light-empty",
+    "dialog": "1318x609",
+    "body": "910/441",
+    "pane": "441/441",
+    "doc": "365x313",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1366x657-en-light-filled",
+    "dialog": "1318x609",
+    "body": "910/441",
+    "pane": "441/441",
+    "doc": "291x327",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1920x955-ar-light-empty",
+    "dialog": "1320x860",
+    "body": "910/692",
+    "pane": "692/692",
+    "doc": "557x448",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1920x955-ar-light-filled",
+    "dialog": "1320x860",
+    "body": "910/692",
+    "pane": "692/692",
+    "doc": "557x474",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1280x689-ar-light-empty",
+    "dialog": "1232x641",
+    "body": "910/473",
+    "pane": "473/473",
+    "doc": "411x345",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-1280x689-ar-light-filled",
+    "dialog": "1232x641",
+    "body": "910/473",
+    "pane": "473/473",
+    "doc": "337x339",
+    "minCaption": 10,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-390x844-ar-light-empty",
+    "dialog": "390x844",
+    "body": "1416/669",
+    "pane": "0/0",
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-390x844-ar-light-filled",
+    "dialog": "390x844",
+    "body": "1416/669",
+    "pane": "0/0",
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-390x844-ar-dark-empty",
+    "dialog": "390x844",
+    "body": "1416/669",
+    "pane": "0/0",
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-390x844-ar-dark-filled",
+    "dialog": "390x844",
+    "body": "1416/669",
+    "pane": "0/0",
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-390x844-en-light-empty",
+    "dialog": "390x844",
+    "body": "1416/669",
+    "pane": "0/0",
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  },
+  {
+    "name": "after-traveller-390x844-en-light-filled",
+    "dialog": "390x844",
+    "body": "1416/669",
+    "pane": "0/0",
+    "doc": null,
+    "minCaption": null,
+    "hOverflow": false
+  }
+]
